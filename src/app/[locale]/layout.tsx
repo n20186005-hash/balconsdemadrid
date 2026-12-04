@@ -114,117 +114,11 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
   const messages = await getMessages();
-  const entity = (messages as any).entity;
-  const faqItems = (messages as any).faq.items;
-  const baseUrl = `https://${entity.domain}`;
-  const heroImage = `${baseUrl}/gallery/balcons-de-madrid-viewpoint.jpg`;
-
-  const touristAttractionSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'TouristAttraction',
-    '@id': `${baseUrl}/#attraction`,
-    name: entity.fullName,
-    alternateName: [
-      entity.shortName,
-      `${entity.city} ${entity.fullName}`,
-    ],
-    description: (messages as any).meta.description,
-    url: baseUrl,
-    image: [
-      heroImage,
-    ],
-    isAccessibleForFree: true,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: entity.fullName,
-      addressLocality: entity.city,
-      addressRegion: entity.province,
-      postalCode: entity.postalCode,
-      addressCountry: entity.countryCode,
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: entity.latitude,
-      longitude: entity.longitude,
-    },
-    hasMap: entity.mapsShareUrl,
-    sameAs: [
-      entity.mapsShareUrl,
-      entity.govtTourismUrl,
-    ],
-  };
-
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqItems.map((item: any) => ({
-      '@type': 'Question',
-      name: item.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.answer,
-      },
-    })),
-  };
-
-  const breadcrumbSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      {
-        '@type': 'ListItem',
-        position: 1,
-        name: 'Home',
-        item: selfUrl,
-      },
-      {
-        '@type': 'ListItem',
-        position: 2,
-        name: entity.fullName,
-        item: selfUrl,
-      },
-    ],
-  };
-
-  const webSiteSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    name: entity.fullName,
-    url: baseUrl,
-    inLanguage: locale,
-  };
-
   const htmlLang = locale === 'gl' ? 'gl' : locale === 'es' ? 'es-ES' : 'en';
 
   return (
     <html lang={htmlLang} suppressHydrationWarning>
       <head>
-        <meta property="og:image" content={heroImage} />
-        <meta property="og:image:alt" content={(messages as any).hero.imageAlt} />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(touristAttractionSchema),
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(faqSchema),
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(breadcrumbSchema),
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(webSiteSchema),
-          }}
-        />
         <script
           dangerouslySetInnerHTML={{
             __html: `

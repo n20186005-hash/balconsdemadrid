@@ -1,3 +1,4 @@
+import { nearbyLabel, NEW_NEARBY_TOPICS } from '@/lib/nearby';
 import { TOPICS } from '@/lib/topics';
 import type { TopicLocale } from '@/lib/topic-types';
 
@@ -15,8 +16,10 @@ const GROUP_LABELS: Record<string, Record<TopicLocale, string>> = {
   visita: { es: 'Visita sin coche', gl: 'Visita sen coche', en: 'Visiting without a car' },
 };
 
+const newSlugs = new Set(NEW_NEARBY_TOPICS.map((topic) => topic.slug));
+
 export default function TopicLinks({ locale }: { locale: TopicLocale }) {
-  const items = TOPICS.map((t) => ({
+  const items = TOPICS.filter((topic) => !newSlugs.has(topic.slug)).map((t) => ({
     slug: t.slug,
     title: t[locale].h1,
     group: t.group,
@@ -45,6 +48,13 @@ export default function TopicLinks({ locale }: { locale: TopicLocale }) {
               : 'Información práctica e independiente para organizar tu visita a los Balcones de Madrid y los alrededores.'}
         </p>
 
+        <a
+          href={`/${locale}/cerca`}
+          className="inline-block rounded-lg border px-4 py-3 mb-8 font-semibold hover:underline"
+          style={{ color: 'var(--accent)', borderColor: 'var(--border-color)' }}
+        >
+          {nearbyLabel[locale]}
+        </a>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
           {groups.map((group) => (
             <div key={group}>

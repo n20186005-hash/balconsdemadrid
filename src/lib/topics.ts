@@ -1,3 +1,4 @@
+import { NEW_NEARBY_TOPICS } from './nearby';
 import { TOPICS_A } from './topics-a';
 import { TOPICS_B } from './topics-b';
 import { TOPICS_C } from './topics-c';
@@ -20,6 +21,7 @@ export const TOPICS: TopicEntry[] = [
   ...TOPICS_F,
   ...TOPICS_G,
   ...TOPICS_H,
+  ...NEW_NEARBY_TOPICS,
 ];
 
 export function getTopic(slug: string, locale: TopicLocale): TopicContent | undefined {

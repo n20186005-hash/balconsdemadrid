@@ -1,0 +1,829 @@
+[
+  {
+    "name": "Mirador de la Columna",
+    "source": "https://turismo.ribeirasacra.org/mirador-de-la-columna",
+    "address": "Caxide, Parada de Sil, 32740 Ourense",
+    "geo": [
+      42.3755,
+      -7.6144
+    ],
+    "free": true,
+    "slug": "cerca/mirador-de-la-columna",
+    "existing": false,
+    "kind": "view",
+    "origin": "Parada de Sil",
+    "via": "OU-0508",
+    "es": "La senda de tierra atraviesa castaños y robles antes de abrirse al último meandro del Sil en Parada de Sil.",
+    "gl": "O carreiro de terra cruza castiñeiros e carballos antes de abrirse ao último meandro do Sil en Parada de Sil.",
+    "en": "A dirt path through chestnuts and oaks opens onto the Sil's last bend in Parada de Sil.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8717-amlzfae/imageMultimediaLarge/Miradoiro_da_Columna_1_.JPG",
+    "approach": [
+      "Desde Parada de Sil, toma la OU-0508. Cerca del kilómetro 5, aparca en la explanada habilitada y continúa unos 200 m por el camino de tierra.",
+      "Desde Parada de Sil, toma a OU-0508. Preto do quilómetro 5, aparca na explanada habilitada e continúa uns 200 m polo camiño de terra.",
+      "From Parada de Sil, take the OU-0508. Use the designated pull-off about 5 km out of town, then follow the dirt path for about 200 m."
+    ]
+  },
+  {
+    "name": "Mirador de A Cividade",
+    "source": "https://turismo.ribeirasacra.org/mirador-de-a-cividade",
+    "address": "Bolmente, Sober, Lugo",
+    "geo": [
+      42.3933,
+      -7.6148
+    ],
+    "free": true,
+    "slug": "cerca/mirador-de-a-cividade",
+    "existing": false,
+    "kind": "view",
+    "origin": "Sober",
+    "via": "Bolmente",
+    "es": "La plataforma de acero de A Cividade en Sober da una perspectiva abierta sobre el embalse de Santo Estevo.",
+    "gl": "A plataforma de aceiro da Cividade en Sober ofrece unha vista aberta sobre o encoro de Santo Estevo.",
+    "en": "A Cividade's steel platform in Sober looks out across the Santo Estevo reservoir.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9137-aoarhzc/imageMultimediaLarge/Mirador_Cividade-1.jpg"
+  },
+  {
+    "name": "Mirador de Triguás",
+    "source": "https://turismo.ribeirasacra.org/mirador-de-triguas",
+    "address": "Triguás, Parada de Sil, Ourense",
+    "geo": [
+      42.3626,
+      -7.5396
+    ],
+    "free": true,
+    "slug": "cerca/mirador-de-triguas",
+    "existing": false,
+    "kind": "view",
+    "origin": "Parada de Sil",
+    "via": "OU-0604",
+    "es": "La ermita y el alto de Triguás permiten combinar patrimonio rural y vistas desde la montaña.",
+    "gl": "A ermida e o alto de Triguás permiten combinar patrimonio rural e vistas desde a montaña.",
+    "en": "The chapel and summit at Triguás pair rural heritage with a mountain panorama.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8960-aerngwz/imageMultimediaLarge/Miradoiro_de_Triguas_2_.JPG"
+  },
+  {
+    "name": "Mirador de Cadeiras",
+    "source": "https://turismo.ribeirasacra.org/mirador-de-cadeiras",
+    "address": "Sampil, Sober, Lugo",
+    "geo": [
+      42.3977,
+      -7.5552
+    ],
+    "free": true,
+    "slug": "cerca/mirador-de-cadeiras",
+    "existing": false,
+    "kind": "view",
+    "origin": "Sober",
+    "via": "LU-P-5903",
+    "es": "Desde el entorno del santuario de Cadeiras destacan las paredes de Parada de Sil y el valle hacia Castro Caldelas.",
+    "gl": "Desde a contorna do santuario de Cadeiras destacan as paredes de Parada de Sil e o val cara a Castro Caldelas.",
+    "en": "From beside Cadeiras sanctuary, look across to the cliffs of Parada de Sil and the valley towards Castro Caldelas.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9179-adequkh/imageMultimediaLarge/Mirador_de_Cadeiras-1.jpg"
+  },
+  {
+    "name": "Mirador de Santiorxo",
+    "source": "https://turismo.ribeirasacra.org/mirador-de-santiorxo",
+    "address": "Santiorxo, Sober, Lugo",
+    "geo": [
+      42.4079,
+      -7.5685
+    ],
+    "free": true,
+    "slug": "cerca/mirador-de-santiorxo",
+    "existing": false,
+    "kind": "view",
+    "origin": "Sober",
+    "via": "LU-P-5903",
+    "es": "Busca Santa Cristina entre los castaños de la orilla opuesta y usa el monasterio como referencia para leer el cañón.",
+    "gl": "Busca Santa Cristina entre os castiñeiros da outra beira e usa o mosteiro como referencia para ler o canón.",
+    "en": "Pick out Santa Cristina among the chestnuts on the far bank and use the monastery to orient yourself in the canyon.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9149-anlyzsv/imageMultimediaLarge/Mirador_Santiorxo-1_fdmi9149.jpg"
+  },
+  {
+    "name": "Mirador de O Boqueiriño",
+    "source": "https://turismo.ribeirasacra.org/miradoiro-do-boqueirino",
+    "address": "Bolmente, Sober, Lugo",
+    "geo": [
+      42.4039,
+      -7.5962
+    ],
+    "free": true,
+    "slug": "cerca/miradoiro-do-boqueirino",
+    "existing": false,
+    "kind": "view",
+    "origin": "Sober",
+    "via": "Bolmente",
+    "es": "El tramo final alterna asfalto y pista forestal. Desde la plataforma, el monasterio de Santa Cristina asoma entre los árboles enfrente.",
+    "gl": "O treito final alterna asfalto e pista forestal. Desde a plataforma, o mosteiro de Santa Cristina asoma entre as árbores da outra beira.",
+    "en": "The final approach mixes tarmac and forest track. From the platform, Santa Cristina monastery peeks through trees on the far bank.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9131-adbhwbq/imageMultimediaLarge/Mirador_Boqueirino-1.jpg"
+  },
+  {
+    "name": "Mirador de A Galeana",
+    "source": "https://turismo.ribeirasacra.org/recurso/mirador-de-a-teixeira",
+    "address": "Cristosende, A Teixeira, 32765 Ourense",
+    "geo": [
+      42.3795,
+      -7.4861
+    ],
+    "free": true,
+    "slug": "cerca/mirador-a-galeana",
+    "existing": false,
+    "kind": "view",
+    "origin": "A Teixeira",
+    "via": "Pedra do Sol",
+    "es": "Entre Cristosende y Pedra do Sol, abre la vista sobre el valle del Mao y su desembocadura junto a Barxacova.",
+    "gl": "Entre Cristosende e Pedra do Sol, abre a vista sobre o val do Mao e a súa desembocadura xunto a Barxacova.",
+    "en": "Between Cristosende and Pedra do Sol, look over the Mao valley to its confluence beside Barxacova.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/74-abqvxal/imageMultimediaLarge/IMAGE_020.jpg"
+  },
+  {
+    "name": "Mirador de Soutochao",
+    "source": "https://turismo.ribeirasacra.org/mirador-de-soutochao",
+    "address": "Doade, Sober, Lugo",
+    "geo": [
+      42.4075,
+      -7.4717
+    ],
+    "free": true,
+    "slug": "cerca/mirador-de-soutochao",
+    "existing": false,
+    "kind": "view",
+    "origin": "Sober",
+    "via": "LU-903",
+    "es": "El monumento al vendimiador y los bancales de Doade muestran cómo se trabaja una ladera de la subzona de Amandi.",
+    "gl": "O monumento ao vendimador e os socalcos de Doade amosan como se traballa unha ladeira da subzona de Amandi.",
+    "en": "The grape picker monument and Doade's vineyard terraces show how vines are tended on the slopes of Amandi.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9165-apsuuuo/imageMultimediaLarge/Mirador_Soutochao-1.jpg"
+  },
+  {
+    "name": "Mirador de As Penas de Matacás",
+    "source": "https://turismo.ribeirasacra.org/mirador-as-penas-de-matacas",
+    "address": "Lg. de Arriba (Paradela), Castro Caldelas, 32764 Ourense",
+    "geo": [
+      42.4077,
+      -7.4361
+    ],
+    "free": true,
+    "slug": "cerca/mirador-as-penas-de-matacas",
+    "existing": false,
+    "kind": "view",
+    "origin": "Castro Caldelas",
+    "via": "Abeleda",
+    "es": "Desde la ladera de Ourense se ven al otro lado del Sil los viñedos de Amandi, ya en Lugo.",
+    "gl": "Desde a ladeira de Ourense vense na outra beira do Sil os viñedos de Amandi, xa en Lugo.",
+    "en": "Look from the Ourense slope across the Sil to the Amandi vineyards in Lugo.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8436-anyctls/imageMultimediaLarge/Mirador_Matacas-11.jpg"
+  },
+  {
+    "name": "Mirador de Penedos do Castro",
+    "source": "https://turismo.ribeirasacra.org/mirador-penedos-do-castro",
+    "address": "Pombar, Nogueira de Ramuín, 32160 Ourense",
+    "geo": [
+      42.4151,
+      -7.6926
+    ],
+    "free": true,
+    "slug": "cerca/mirador-penedos-do-castro",
+    "existing": false,
+    "kind": "view",
+    "origin": "Luintra",
+    "via": "Pombar",
+    "es": "Desde Pombar un sendero de unos 300 metros asciende hacia los peñascos que enmarcan Santo Estevo.",
+    "gl": "Desde Pombar un carreiro duns 300 metros sobe cara aos penedos que enmarcan Santo Estevo.",
+    "en": "A roughly 300-metre path from Pombar leads to rocky outcrops framing Santo Estevo.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8748-asoxolt/imageMultimediaLarge/Miradoiro_de_Penedos_de_Castro_3_.JPG"
+  },
+  {
+    "name": "Mirador de Moura",
+    "source": "https://turismo.ribeirasacra.org/miradoiro-de-moura",
+    "address": "Moura, Nogueira de Ramuín, Ourense",
+    "geo": [
+      42.4397,
+      -7.7146
+    ],
+    "free": true,
+    "slug": "cerca/miradoiro-de-moura",
+    "existing": false,
+    "kind": "view",
+    "origin": "Luintra",
+    "via": "OU-0508",
+    "es": "Compara la ladera de Santo Estevo, cubierta de robles y castaños, con la de Pombeiro al otro lado.",
+    "gl": "Compara a ladeira de Santo Estevo, cuberta de carballos e castiñeiros, coa de Pombeiro na outra beira.",
+    "en": "Compare the oak and chestnut woods around Santo Estevo with the slope of Pombeiro across the river.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8738-amhwaeo/imageMultimediaLarge/Miradoiro_de_Moura_4_.JPG"
+  },
+  {
+    "name": "Mirador de Pena do Castelo",
+    "source": "https://turismo.ribeirasacra.org/mirador-pena-do-castelo",
+    "address": "Doade, Sober, Lugo",
+    "geo": [
+      42.4124,
+      -7.4679
+    ],
+    "free": true,
+    "slug": "cerca/mirador-pena-do-castelo",
+    "existing": false,
+    "kind": "view",
+    "origin": "Sober",
+    "via": "Doade",
+    "es": "Desde lo alto de Doade, los bancales se escalonan bajo el mirador hasta el cauce del Sil.",
+    "gl": "Desde o alto de Doade, os socalcos baixan baixo o miradoiro ata o leito do Sil.",
+    "en": "From above Doade, vineyard terraces step down below the viewpoint to the Sil.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9155-ayahtma/imageMultimediaLarge/Mirador_Pena_do_Castelo-7.jpg"
+  },
+  {
+    "name": "Mirador do Duque",
+    "source": "https://turismo.ribeirasacra.org/mirador-do-duque",
+    "address": "Miradoiro do Duque, Monforte de Lemos, 27416 Lugo",
+    "geo": [
+      42.4125,
+      -7.4481
+    ],
+    "free": false,
+    "slug": "cerca/mirador-do-duque",
+    "existing": false,
+    "kind": "view",
+    "origin": "Monforte de Lemos",
+    "via": "LU-903",
+    "es": "La subida señalizada desde la LU-903 lleva al punto panorámico de la vertiente lucense, por encima del corredor fluvial del Sil.",
+    "gl": "A subida sinalizada desde a LU-903 leva ao punto panorámico da vertente lucense, por riba do corredor fluvial do Sil.",
+    "en": "The signed climb from the LU-903 leads to a panoramic stop on the Lugo side of the Sil.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/7776-aaorerx/imageMultimediaLarge/Mirador_do_Duque_6_.JPG"
+  },
+  {
+    "name": "Mirador do Cabo do Mundo",
+    "source": "https://turismo.ribeirasacra.org/mirador-cabo-do-mundo",
+    "address": "Lugar San Mamede, 69, O Saviñao, 27548 Lugo",
+    "geo": [
+      42.5627,
+      -7.6705
+    ],
+    "free": true,
+    "slug": "cerca/mirador-cabo-do-mundo",
+    "existing": false,
+    "kind": "view",
+    "origin": "Escairón",
+    "via": "LU-P-4102",
+    "es": "El Miño dibuja una amplia curva frente a San Mamede. Usa el punto de San Mamede para distinguirlo de Cabo do Mundo II, en Fontela.",
+    "gl": "O Miño debuxa unha curva ampla fronte a San Mamede. Usa o punto de San Mamede para distinguilo de Cabo do Mundo II, en Fontela.",
+    "en": "The Miño makes a broad bend below San Mamede. Use the San Mamede pin to distinguish this stop from Cabo do Mundo II in Fontela.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/14618-aqodfmv/imageMultimediaLarge/Miradoiro_de_Cabo_do_Mundo_-_Panoramica.jpg"
+  },
+  {
+    "name": "Embarcadero de Santo Estevo",
+    "source": "https://turismo.ribeirasacra.org/embarcadero-santo-estevo",
+    "address": "Loureiro, Nogueira de Ramuín, Ourense",
+    "geo": [
+      42.4081,
+      -7.643
+    ],
+    "free": false,
+    "slug": "cerca/embarcadero-santo-estevo",
+    "existing": false,
+    "kind": "dock",
+    "origin": "Luintra",
+    "via": "Loureiro",
+    "es": "El acceso a pie desde los estacionamientos de Loureiro baja al Sil, donde se embarca para ver el cañón desde el agua.",
+    "gl": "O acceso a pé desde os aparcadoiros de Loureiro baixa ao Sil, onde se embarca para ver o canón desde a auga.",
+    "en": "Walk down from the Loureiro parking areas to board on the Sil and look up at the canyon walls from the water.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8536-almskob/imageMultimediaLarge/Embarcadoiro_de_Santo_Estevo_3_.JPG"
+  },
+  {
+    "name": "Embarcadoiro dos Chancís",
+    "source": "https://turismo.ribeirasacra.org/gl/embarcadoiro-dos-chancis",
+    "address": "Os Chancís, Sober, Lugo",
+    "geo": [
+      42.4092,
+      -7.6323
+    ],
+    "free": false,
+    "slug": "cerca/embarcadoiro-dos-chancis",
+    "existing": false,
+    "kind": "dock",
+    "origin": "Sober",
+    "via": "Rúa do Outeiro",
+    "es": "Desde el aparcamiento alto, baja a las escaleras de piedra que llevan al embarcadero de Os Chancís.",
+    "gl": "Desde o aparcadoiro alto, baixa ás escaleiras de pedra que levan ao embarcadoiro dos Chancís.",
+    "en": "From the upper parking area, descend to the stone steps that lead to the Os Chancís landing.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9115-apqtdsl/imageMultimediaLarge/Embarcadero_Os_Chancis-1.jpg"
+  },
+  {
+    "name": "Monasterio de San Pedro de Rocas",
+    "source": "https://turismo.ribeirasacra.org/monasterio-de-san-pedro-de-rocas",
+    "address": "San Pedro de Rocas, Esgos, 32720 Ourense",
+    "geo": [
+      42.3419,
+      -7.7134
+    ],
+    "free": true,
+    "slug": "cerca/monasterio-de-san-pedro-de-rocas",
+    "existing": false,
+    "kind": "heritage",
+    "origin": "Esgos",
+    "via": "OU-0509",
+    "es": "Las capillas excavadas en la roca y las sepulturas del conjunto explican el origen eremítico del lugar.",
+    "gl": "As capelas escavadas na rocha e as sepulturas do conxunto explican a orixe eremítica do lugar.",
+    "en": "Rock-cut chapels and graves give a sense of the site's beginnings as a retreat for hermits.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/38-acineos/imageMultimediaLarge/RS_S.Pedro_de_Rocas_interior__fdmi38.jpg"
+  },
+  {
+    "name": "Monasterio de Santa María de Xunqueira de Espadanedo",
+    "source": "https://turismo.ribeirasacra.org/monasterio-de-santa-maria-xunqueira-de-espadanedo",
+    "address": "Praza dos Amigos, s/n, Xunqueira de Espadanedo, 32730 Ourense",
+    "geo": [
+      42.318,
+      -7.6293
+    ],
+    "free": false,
+    "slug": "cerca/monasterio-de-santa-maria-xunqueira-de-espadanedo",
+    "existing": false,
+    "kind": "heritage",
+    "origin": "Xunqueira de Espadanedo",
+    "via": "OU-536",
+    "es": "En la Praza dos Amigos, el conjunto reúne una iglesia de tradición cisterciense y dependencias que hoy usa el concello.",
+    "gl": "Na Praza dos Amigos, o conxunto reúne unha igrexa de tradición cisterciense e dependencias que hoxe usa o concello.",
+    "en": "On Praza dos Amigos, the complex brings together a Cistercian church and buildings now used by the town council.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/2690-ascvnek/imageMultimediaLarge/dscf1872-600x450-1.jpg"
+  },
+  {
+    "name": "Rectoral de Gundivós",
+    "source": "https://turismo.ribeirasacra.org/rectoral-de-gundivos",
+    "address": "Igrexa de Gundivós, s/n, Sober, 27460 Lugo",
+    "geo": [
+      42.4463,
+      -7.5408
+    ],
+    "free": false,
+    "slug": "cerca/rectoral-de-gundivos",
+    "existing": false,
+    "kind": "museum",
+    "origin": "Sober",
+    "via": "LU-V-6031",
+    "es": "Una rectoral del siglo XVIII acoge el taller y centro de interpretación donde se explica la tradición alfarera de Gundivós.",
+    "gl": "Unha reitoral do século XVIII acolle o obradoiro e centro de interpretación onde se explica a tradición oleira de Gundivós.",
+    "en": "An eighteenth-century rectory houses a workshop and interpretation centre devoted to Gundivós pottery.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/2286-airvrgi/imageMultimediaLarge/Alfareria_Elias_Rectoral_de_Gundivos_interior_.JPG"
+  },
+  {
+    "name": "Cascada de Augacaída",
+    "source": "https://turismo.ribeirasacra.org/fervenza-de-augacaida",
+    "address": "Marce, Pantón, Lugo",
+    "geo": [
+      42.5172,
+      -7.7127
+    ],
+    "free": true,
+    "slug": "cerca/fervenza-de-augacaida",
+    "existing": false,
+    "kind": "nature",
+    "origin": "Pantón",
+    "via": "Guítara",
+    "es": "La ruta por Marce permite juntar la caída de agua con un paseo de bosque en la vertiente del Miño.",
+    "gl": "A ruta por Marce permite xuntar a caída de auga cun paseo de bosque na vertente do Miño.",
+    "en": "The trail via Marce pairs the waterfall with a woodland walk on the Miño slopes.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/7765-arbtizb/imageMultimediaLarge/Augacaida_2_.JPG"
+  },
+  {
+    "name": "Museo del Ferrocarril de Galicia",
+    "source": "https://turismo.ribeirasacra.org/eisenbahnmuseum-von-galicien",
+    "address": "Prolongación Padre Feijoo, s/n, Monforte de Lemos, 27400 Lugo",
+    "geo": [
+      42.5387,
+      -7.4999
+    ],
+    "free": false,
+    "slug": "cerca/museo-ferrocarril-galicia",
+    "existing": false,
+    "kind": "museum",
+    "origin": "Monforte de Lemos",
+    "via": "Rúa Juan Montes",
+    "es": "El museo ferroviario cuenta cómo el tren transformó Monforte y utiliza instalaciones del antiguo nudo ferroviario.",
+    "gl": "O museo ferroviario conta como o tren transformou Monforte e utiliza instalacións do antigo nó ferroviario.",
+    "en": "The railway museum uses facilities from the former junction to show how the railways transformed Monforte.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/13565-anxfixx/imageMultimediaLarge/Museo_do_Ferrocarril_de_Galicia_1_.JPG"
+  },
+  {
+    "name": "Monasterio de Santa María de Montederramo",
+    "source": "https://turismo.ribeirasacra.org/es/monasterio-santa-maria-de-montederramo",
+    "address": "Plaza de Montederramo, s/n, Montederramo, 32750 Ourense",
+    "geo": [
+      42.2745,
+      -7.5022
+    ],
+    "free": false,
+    "slug": "cerca/monasterio-santa-maria-de-montederramo",
+    "existing": false,
+    "kind": "heritage",
+    "origin": "Montederramo",
+    "via": "OU-0602",
+    "es": "El monasterio domina la plaza del pueblo y su documento fundacional recoge una de las primeras menciones a la Ribeira Sacra.",
+    "gl": "O mosteiro domina a praza da vila e o seu documento fundacional recolle unha das primeiras mencións á Ribeira Sacra.",
+    "en": "The monastery dominates the village square and its foundation document records an early mention of Ribeira Sacra.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/176-algscla/imageMultimediaLarge/RS_Sta.Maria_de_Montederramo_coro_.jpg"
+  },
+  {
+    "name": "Monasterio de San Salvador de Ferreira",
+    "source": "https://turismo.ribeirasacra.org/es/monasterio-san-salvador-de-ferreira",
+    "address": "A Vila do Mato, Pantón, 27430 Lugo",
+    "geo": [
+      42.5085,
+      -7.6196
+    ],
+    "free": false,
+    "slug": "cerca/monasterio-san-salvador-de-ferreira",
+    "existing": false,
+    "kind": "heritage",
+    "origin": "Ferreira de Pantón",
+    "via": "N-120a",
+    "es": "El monasterio de Ferreira conserva vida monástica. La visita guiada da acceso a espacios como el claustro y la bodega-museo.",
+    "gl": "O mosteiro de Ferreira conserva vida monástica. A visita guiada dá acceso a espazos como o claustro e a adega-museo.",
+    "en": "Ferreira remains a working monastery. A guided visit takes in spaces such as the cloister and cellar museum.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/161-amrdnos/imageMultimediaLarge/Monasterio_Bernardas_de_Ferreira_interior_.jpg"
+  },
+  {
+    "name": "Monasterio de San Vicente do Pino",
+    "source": "https://turismo.ribeirasacra.org/es/monasterio-san-vicente-do-pino",
+    "address": "Plaza Luis de Góngora y Argote, Monforte de Lemos, 27400 Lugo",
+    "geo": [
+      42.5236,
+      -7.5105
+    ],
+    "free": true,
+    "slug": "cerca/monasterio-san-vicente-do-pino",
+    "existing": false,
+    "kind": "heritage",
+    "origin": "Monforte de Lemos",
+    "via": "Rúa Real",
+    "es": "El conjunto corona el monte de San Vicente. La subida desde el casco histórico cambia la perspectiva sobre Monforte.",
+    "gl": "O conxunto coroa o monte de San Vicente. A subida desde o casco histórico cambia a perspectiva sobre Monforte.",
+    "en": "The monastery crowns San Vicente hill. The walk up from the old town gives a new view of Monforte.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/7941-akehsiw/imageMultimediaLarge/Monasterio_de_San_Vicente_do_Pino_2.jpg"
+  },
+  {
+    "name": "Ruinas del monasterio de San Paio",
+    "source": "https://turismo.ribeirasacra.org/es/monasterio-san-paio-de-abeleda",
+    "address": "Aldea San Miguel, 66, Castro Caldelas, 32774 Ourense",
+    "geo": [
+      42.3896,
+      -7.4487
+    ],
+    "free": true,
+    "slug": "cerca/monasterio-san-paio-de-abeleda",
+    "existing": false,
+    "kind": "heritage",
+    "origin": "Castro Caldelas",
+    "via": "OU-0607",
+    "es": "Observa desde el exterior la cabecera rectangular y la pequeña espadaña que se conserva en el lado norte de la iglesia.",
+    "gl": "Observa desde fóra a cabeceira rectangular e a pequena espadana que se conserva no lado norte da igrexa.",
+    "en": "From outside, look for the rectangular chancel and the little belfry that survives on the church's north side.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/7984-ayqfqkj/imageMultimediaLarge/Mosteiro_San_Paio_4_.JPG"
+  },
+  {
+    "name": "Iglesia de Santa María de Pesqueiras",
+    "source": "https://turismo.ribeirasacra.org/es/iglesia-santa-maria-de-pesqueiras",
+    "address": "Pesqueiras (Santa María), Chantada, 27516 Lugo",
+    "geo": [
+      42.6305,
+      -7.7288
+    ],
+    "free": true,
+    "slug": "cerca/iglesia-santa-maria-de-pesqueiras",
+    "existing": false,
+    "kind": "heritage",
+    "origin": "Chantada",
+    "via": "Pesqueiras",
+    "es": "La iglesia románica conserva la historia de un antiguo monasterio femenino benedictino en la ribera del Miño.",
+    "gl": "A igrexa románica conserva a historia dun antigo mosteiro feminino beneditino na ribeira do Miño.",
+    "en": "The Romanesque church recalls a former Benedictine convent on the Miño slopes.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/567-anbpzck/imageMultimediaLarge/DSC_0045.JPG"
+  },
+  {
+    "name": "Iglesia de San Miguel de Eiré",
+    "source": "https://turismo.ribeirasacra.org/es/iglesia-san-miguel-de-eire",
+    "address": "O Mosteiro, Pantón, 27439 Lugo",
+    "geo": [
+      42.5182,
+      -7.6479
+    ],
+    "free": true,
+    "slug": "cerca/iglesia-san-miguel-de-eire",
+    "existing": false,
+    "kind": "heritage",
+    "origin": "Pantón",
+    "via": "LU-P-4102",
+    "es": "La torre sobre el crucero distingue este templo románico, heredero de un monasterio femenino del siglo XII.",
+    "gl": "A torre sobre o cruceiro distingue este templo románico, herdeiro dun mosteiro feminino do século XII.",
+    "en": "The tower over the crossing distinguishes this Romanesque church, which grew out of a twelfth-century convent.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/393-ajhrzac/imageMultimediaLarge/RS_San_Miguel_de_Eire_interior_.jpg"
+  },
+  {
+    "name": "Iglesia de Santo Estevo de Atán",
+    "source": "https://turismo.ribeirasacra.org/es/iglesia-santo-estevo-de-atan",
+    "address": "Atán, Pantón, Lugo",
+    "geo": [
+      42.5005,
+      -7.7031
+    ],
+    "free": true,
+    "slug": "cerca/iglesia-santo-estevo-de-atan",
+    "existing": false,
+    "kind": "heritage",
+    "origin": "Pantón",
+    "via": "Guítara",
+    "es": "En la margen izquierda del Miño, Atán conserva un templo de comienzos del siglo XIII ligado a un enclave monástico anterior.",
+    "gl": "Na beira esquerda do Miño, Atán conserva un templo de comezos do século XIII ligado a un enclave monástico anterior.",
+    "en": "On the left bank of the Miño, Atán preserves an early thirteenth-century church linked to an older monastic site.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/573-afomftt/imageMultimediaLarge/RS_Monasterio_de_Atan_puerta_principal_.jpg"
+  },
+  {
+    "name": "Iglesia de San Fiz de Cangas",
+    "source": "https://turismo.ribeirasacra.org/es/iglesia-san-fiz-de-cangas",
+    "address": "San Fiz de Cangas, Pantón, 27437 Lugo",
+    "geo": [
+      42.4866,
+      -7.6409
+    ],
+    "free": true,
+    "slug": "cerca/iglesia-san-fiz-de-cangas",
+    "existing": false,
+    "kind": "heritage",
+    "origin": "Pantón",
+    "via": "LU-P-4103",
+    "es": "La variedad de volúmenes exteriores refleja las reformas del templo. En el interior se conservan retablos de los siglos XVIII y XIX.",
+    "gl": "A variedade de volumes exteriores reflicte as reformas do templo. No interior consérvanse retablos dos séculos XVIII e XIX.",
+    "en": "The changing shapes outside reflect successive alterations. Inside are eighteenth- and nineteenth-century altarpieces.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/380-axpgfun/imageMultimediaLarge/RS_San_Fiz_de_Cangas_pinturas_.jpg"
+  },
+  {
+    "name": "Iglesia de San Vicente de Pombeiro",
+    "source": "https://turismo.ribeirasacra.org/es/iglesia-san-vicente-de-pombeiro",
+    "address": "O Priorato, Pantón, 27470 Lugo",
+    "geo": [
+      42.4481,
+      -7.703
+    ],
+    "free": true,
+    "slug": "cerca/iglesia-san-vicente-de-pombeiro",
+    "existing": false,
+    "kind": "heritage",
+    "origin": "Os Peares",
+    "via": "N-120a",
+    "es": "Esta iglesia guarda la memoria del antiguo monasterio de Pombeiro en la ladera del Sil.",
+    "gl": "Esta igrexa garda a memoria do antigo mosteiro de Pombeiro na ladeira do Sil.",
+    "en": "The church preserves the memory of Pombeiro's former monastery on the Sil slope.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/7807-anynoag/imageMultimediaLarge/San_Vicente_de_Pombeiro_3_.jpg"
+  },
+  {
+    "name": "Embarcadero de la Diputación de Lugo - Ponte do Sil",
+    "source": "https://turismo.ribeirasacra.org/es/embarcadero-de-la-diputacion-de-lugo-ponte-do-sil",
+    "address": "LU-903, km. 17, Monforte de Lemos, Lugo",
+    "geo": [
+      42.4094,
+      -7.4437
+    ],
+    "free": false,
+    "slug": "cerca/embarcadero-de-la-diputacion-de-lugo-ponte-do-sil",
+    "existing": false,
+    "kind": "dock",
+    "origin": "Monforte de Lemos",
+    "via": "LU-903",
+    "es": "En el acceso lucense de Ponte do Sil salen los barcos de la Diputación de Lugo. Comprueba el muelle indicado en el billete.",
+    "gl": "No acceso lucense da Ponte do Sil saen os barcos da Deputación de Lugo. Comproba o peirao indicado no billete.",
+    "en": "Lugo's provincial boat trips depart from the Lugo side of Ponte do Sil. Match the pier to the name on your ticket.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8457-ajjtzvf/imageMultimediaLarge/Embarcadero_Ponte_do_Sil-Monforte-0239.jpg"
+  },
+  {
+    "name": "Mirador de Pena do Pobre",
+    "source": "https://turismo.ribeirasacra.org/mirador-de-pena-do-pobre",
+    "address": "Nogueira de Ramuín, 32160 Ourense",
+    "geo": [
+      42.4031,
+      -7.636
+    ],
+    "free": true,
+    "slug": "cerca/mirador-de-pena-do-pobre",
+    "existing": false,
+    "kind": "view",
+    "origin": "Luintra",
+    "via": "Alberguería",
+    "es": "El camino desde el cementerio de Alberguería lleva a un punto elevado al que se accede a pie.",
+    "gl": "O camiño desde o cemiterio da Alberguería leva a un punto elevado ao que se accede a pé.",
+    "en": "The path from Alberguería cemetery leads to a high viewpoint reached on foot.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/7893-aqzwolc/imageMultimediaLarge/Mirador_Pena_do_Pobre-0050.jpg"
+  },
+  {
+    "name": "Playa fluvial de A Cova",
+    "source": "https://turismo.ribeirasacra.org/praia-fluvial-da-cova",
+    "address": "Rego da Lama, O Saviñao, 27548 Lugo",
+    "geo": [
+      42.5653,
+      -7.6828
+    ],
+    "free": true,
+    "slug": "cerca/praia-fluvial-da-cova",
+    "existing": false,
+    "kind": "nature",
+    "origin": "Escairón",
+    "via": "LU-P-4102",
+    "es": "En Rego da Lama, la orilla del Miño abre una playa fluvial donde se puede combinar un paseo con actividades náuticas de temporada.",
+    "gl": "En Rego da Lama, a beira do Miño abre unha praia fluvial onde se pode combinar un paseo con actividades náuticas de tempada.",
+    "en": "At Rego da Lama, a Miño river beach pairs a waterside walk with seasonal boating activities.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/13402-aplixsr/imageMultimediaLarge/Praia_da_Cova_4_.JPG"
+  },
+  {
+    "name": "Monasterio de Santa Cristina de Ribas de Sil",
+    "source": "https://turismo.ribeirasacra.org/monasterio-de-santa-cristina-de-ribas-de-sil",
+    "address": "Caxide (Santa Cristina) Lugar: Castro, Parada de Sil, 32749 Ourense",
+    "geo": [
+      42.3959,
+      -7.5884
+    ],
+    "free": false,
+    "slug": "cerca/santa-cristina",
+    "existing": true,
+    "kind": "heritage",
+    "origin": "Parada de Sil",
+    "via": "Castro",
+    "es": "El conjunto benedictino se esconde entre los castaños del souto de Merilán.",
+    "gl": "O conxunto beneditino agóchase entre os castiñeiros do souto de Merilán.",
+    "en": "The Benedictine complex sits among the chestnuts of the Merilán woodland.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/165-arbupcm/imageMultimediaLarge/DSC_1281.JPG"
+  },
+  {
+    "name": "Mirador de Castro/A Mirada Máxica/As Xariñas",
+    "source": "https://turismo.ribeirasacra.org/mirador-de-castro",
+    "address": "Castro, Parada de Sil, Ourense",
+    "geo": [
+      42.39,
+      -7.5896
+    ],
+    "free": true,
+    "slug": "cerca/mirador-de-castro",
+    "existing": true,
+    "kind": "view",
+    "origin": "Parada de Sil",
+    "via": "Camping Canón do Sil",
+    "es": "Dos pasarelas de madera se asoman al Sil. Consulta el acceso al camping, ya que el mirador está en propiedad privada.",
+    "gl": "Dúas pasarelas de madeira asómanse ao Sil. Consulta o acceso co cámping, pois o miradoiro está nunha propiedade privada.",
+    "en": "Two wooden platforms reach out over the Sil. Check access with the campsite, as the viewpoint is on private land.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8179-aoqfdhe/imageMultimediaLarge/Miradoiro_de_Castro_1_.JPG",
+    "approach": [
+      "Desde Parada de Sil, toma la carretera hacia Santa Cristina. Tras 2,5 km, consulta dónde aparcar con el Camping Canón do Sil y sigue el camino que bordea el camping.",
+      "Desde Parada de Sil, toma a estrada cara a Santa Cristina. Tras 2,5 km, consulta onde aparcar co Camping Canón do Sil e segue o camiño que bordea o cámping.",
+      "From Parada de Sil, take the road towards Santa Cristina. After 2.5 km, ask Camping Canón do Sil where to park and follow the path around the campsite."
+    ]
+  },
+  {
+    "name": "Mirador de Cabezoás",
+    "source": "https://turismo.ribeirasacra.org/mirador-de-cabezoas",
+    "address": "Carretera OU-0508, Parada de Sil, 32749 Ourense",
+    "geo": [
+      42.3737,
+      -7.6047
+    ],
+    "free": true,
+    "slug": "cerca/cabezoas",
+    "existing": true,
+    "kind": "view",
+    "origin": "Parada de Sil",
+    "via": "OU-0508",
+    "es": "El granito del Coto das Boedas permite seguir de un vistazo el trazado del último meandro del Sil en Parada de Sil.",
+    "gl": "O granito do Coto das Boedas permite seguir dunha ollada o trazado do último meandro do Sil en Parada de Sil.",
+    "en": "The granite mass of Coto das Boedas makes the Sil's last bend in Parada de Sil easy to trace.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/120-aocrcec/imageMultimediaLarge/RS_Mirador_Cabezoas.jpg"
+  },
+  {
+    "name": "Mirador de Vilouxe",
+    "source": "https://turismo.ribeirasacra.org/mirador-de-vilouxe",
+    "address": "Vilouxe, Nogueira de Ramuín, Ourense",
+    "geo": [
+      42.3816,
+      -7.6234
+    ],
+    "free": true,
+    "slug": "cerca/vilouxe",
+    "existing": true,
+    "kind": "view",
+    "origin": "Luintra",
+    "via": "OU-0508",
+    "es": "Vilouxe mira al Coto das Boedas desde un balcón natural de roca. Haz la parada con tiempo seco y mantén distancia del borde.",
+    "gl": "Vilouxe mira ao Coto das Boedas desde un balcón natural de rocha. Fai a parada con tempo seco e mantén distancia do bordo.",
+    "en": "Vilouxe faces Coto das Boedas from a natural rock overlook. Visit in dry weather and give the edge plenty of space.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8764-adtvedu/imageMultimediaLarge/Miradoiros_de_Vilouxe_1_.JPG"
+  },
+  {
+    "name": "Pasarelas del río Mao",
+    "source": "https://turismo.ribeirasacra.org/pasarelas-del-rio-mao",
+    "address": "A Fábrica da Luz, Barxacova, Parada de Sil, Ourense",
+    "geo": [
+      42.3754,
+      -7.4975
+    ],
+    "free": true,
+    "slug": "cerca/pasarelas-del-mao",
+    "existing": true,
+    "kind": "nature",
+    "origin": "Parada de Sil",
+    "via": "A Fábrica da Luz",
+    "es": "Desde A Fábrica da Luz, las pasarelas de madera permiten entrar en el desfiladero del Mao cerca del agua.",
+    "gl": "Desde A Fábrica da Luz, as pasarelas de madeira permiten entrar no desfiladeiro do Mao preto da auga.",
+    "en": "From A Fábrica da Luz, wooden walkways take you into the Mao gorge close to the water.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/7863-aursyrh/imageMultimediaLarge/Pasarelas_do_Rio_Mao_1_.jpg"
+  },
+  {
+    "name": "Casa do Chocolate de Teimende",
+    "source": "https://turismo.ribeirasacra.org/en/teimende-chocolate-house-museum",
+    "address": "Teimende, Parada de Sil, 32748 Ourense",
+    "geo": [
+      42.3681,
+      -7.5718
+    ],
+    "free": false,
+    "slug": "cerca/museo-del-chocolate",
+    "existing": true,
+    "kind": "museum",
+    "origin": "Parada de Sil",
+    "via": "OU-0605",
+    "es": "Las máquinas de la familia Casares explican el proceso tradicional, desde el grano de cacao hasta la distribución del chocolate.",
+    "gl": "As máquinas da familia Casares explican o proceso tradicional, desde o gran de cacao ata a distribución do chocolate.",
+    "en": "Machines donated by the Casares family trace the traditional process from cacao beans to chocolate distribution.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/14844-azrljnq/imageMultimediaLarge/Parada_de_Sil_-2.jpg"
+  },
+  {
+    "name": "Castaño Milenario de Entrambosríos",
+    "source": "https://turismo.ribeirasacra.org/castano-milenario-de-entrambosrios",
+    "address": "Entrambosríos, Parada de Sil, Ourense",
+    "geo": [
+      42.3695,
+      -7.5547
+    ],
+    "free": true,
+    "slug": "cerca/castano-entrambosrrios",
+    "existing": true,
+    "kind": "nature",
+    "origin": "Parada de Sil",
+    "via": "Chandrexa",
+    "es": "El castaño de Entrambosríos muestra la escala que alcanzan los árboles de un souto tradicional.",
+    "gl": "O castiñeiro de Entrambosríos amosa a escala que alcanzan as árbores dun souto tradicional.",
+    "en": "The Entrambosríos chestnut shows the size trees can reach in a traditional managed chestnut grove.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8498-agoamub/imageMultimediaLarge/Castineiro_de_Entranbosrios_13_.JPG"
+  },
+  {
+    "name": "Necrópolis de San Vítor de Barxacova",
+    "source": "https://turismo.ribeirasacra.org/necropole-de-san-vitor-de-barxacova",
+    "address": "Barxacova, Parada de Sil, 32740 Ourense",
+    "geo": [
+      42.3737,
+      -7.5027
+    ],
+    "free": false,
+    "slug": "cerca/san-vitor-de-barxacova",
+    "existing": true,
+    "kind": "heritage",
+    "origin": "Parada de Sil",
+    "via": "OU-0605",
+    "es": "Las tumbas excavadas en la roca dejan ver el trazado de la necrópolis y los encajes de algunas tapas.",
+    "gl": "As tumbas escavadas na rocha deixan ver o trazado da necrópole e os encaixes dalgunhas tampas.",
+    "en": "The rock-cut graves reveal the layout of the burial ground and the grooves that held some of the covers.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/213-aqqrzhc/imageMultimediaLarge/DSC_1311.JPG"
+  },
+  {
+    "name": "Monasterio de Santo Estevo de Ribas de Sil",
+    "source": "https://turismo.ribeirasacra.org/monasterio-santo-estevo-de-ribas-de-sil",
+    "address": "Santo Estevo de Ribas de Sil, Nogueira de Ramuín, 32162 Ourense",
+    "geo": [
+      42.4172,
+      -7.6856
+    ],
+    "free": false,
+    "slug": "cerca/santo-estevo",
+    "existing": true,
+    "kind": "heritage",
+    "origin": "Luintra",
+    "via": "Pombar",
+    "es": "El monasterio de Santo Estevo, hoy también parador, permite distinguir las distintas etapas de su arquitectura en los claustros.",
+    "gl": "O mosteiro de Santo Estevo, hoxe tamén parador, permite distinguir as distintas etapas da súa arquitectura nos claustros.",
+    "en": "Santo Estevo monastery now also houses a parador. Its cloisters show distinct stages of the complex's architecture.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/187-apnoath/imageMultimediaLarge/RS_Sto._Estevo_de_Ribas_de_Sil_.jpg"
+  },
+  {
+    "name": "Castillo de Castro Caldelas",
+    "source": "https://turismo.ribeirasacra.org/castillo-de-castro-caldelas",
+    "address": "Praza da Torre, 6, Castro Caldelas, 32760 Ourense",
+    "geo": [
+      42.3762,
+      -7.4157
+    ],
+    "free": false,
+    "slug": "cerca/castro-caldelas",
+    "existing": true,
+    "kind": "heritage",
+    "origin": "Castro Caldelas",
+    "via": "Praza do Prado",
+    "es": "Sube desde la Praza do Prado por el casco antiguo hasta la fortaleza que defendía los dominios de los condes de Lemos.",
+    "gl": "Sube desde a Praza do Prado polo casco antigo ata a fortaleza que defendía os dominios dos condes de Lemos.",
+    "en": "Climb from Praza do Prado through the old town to the fortress that defended the lands of the Counts of Lemos.",
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/17291-abaihkg/imageMultimediaLarge/Cartel_visitas_guiadas_temp_baja_2025_-_emails.jpg"
+  }
+]

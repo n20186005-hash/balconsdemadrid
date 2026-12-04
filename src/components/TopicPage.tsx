@@ -1,3 +1,4 @@
+import { getNearbyPlace, nearbyLabel } from '@/lib/nearby';
 import RichInline from './RichInline';
 import type { TopicContent, TopicLocale } from '@/lib/topic-types';
 import { INDEPENDENT_NOTE } from '@/lib/topic-types';
@@ -27,10 +28,18 @@ export default function TopicPage({
 }: Props) {
   const selfUrl = `${baseUrl}/${locale}/${slug}`;
 
+  const place = getNearbyPlace(slug, locale);
+  const localHome = { es: 'Inicio', gl: 'Inicio', en: 'Home' }[locale];
+
+  const faq = place?.existing ? [
+    ...content.faq,
+    { question: place.details.questions[3], answer: place.tips },
+    { question: place.details.questions[4], answer: place.labels.reviews },
+  ] : content.faq;
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: content.faq.map((f) => ({
+    mainEntity: faq.map((f) => ({
       '@type': 'Question',
       name: f.question,
       acceptedAnswer: { '@type': 'Answer', text: f.answer },
@@ -41,7 +50,7 @@ export default function TopicPage({
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/${locale}` },
+      { '@type': 'ListItem', position: 1, name: localHome, item: `${baseUrl}/${locale}` },
       { '@type': 'ListItem', position: 2, name: content.h1, item: selfUrl },
     ],
   };
@@ -53,7 +62,16 @@ export default function TopicPage({
     description: content.description,
     url: selfUrl,
     inLanguage: locale,
-    about: { '@type': 'TouristAttraction', name: entityName },
+    about: place ? {
+      '@type': 'TouristAttraction',
+      '@id': `${selfUrl}#place`,
+      name: place.name,
+      address: place.address,
+      image: place.image,
+      geo: { '@type': 'GeoCoordinates', latitude: place.geo[0], longitude: place.geo[1] },
+      hasMap: place.maps,
+      sameAs: place.source,
+    } : { '@type': 'TouristAttraction', name: entityName },
     isPartOf: { '@type': 'WebSite', name: entityName, url: baseUrl },
   };
 
@@ -72,14 +90,14 @@ export default function TopicPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
       />
 
-      <article className="section-padding" style={{ background: 'var(--bg-primary)' }}>
+      <article className="section-padding text-[var(--text-primary)]" style={{ background: 'var(--bg-primary)' }}>
         <div className="max-w-3xl mx-auto">
           <a
             href={`/${locale}`}
             className="text-sm hover:underline mb-6 inline-block"
             style={{ color: 'var(--text-muted)' }}
           >
-            {locale === 'gl' ? '← Inicio' : locale === 'en' ? '← Home' : '← Inicio'}
+            ← {localHome}
           </a>
 
           <h1
@@ -92,6 +110,35 @@ export default function TopicPage({
           <p className="text-lg leading-relaxed mb-10" style={{ color: 'var(--text-secondary)' }}>
             <RichInline text={content.intro} />
           </p>
+
+          {place && (
+            <>
+              <div className="flex flex-wrap gap-x-5 gap-y-2 mb-5 text-sm">
+                <a className="underline" href={place.maps}>{place.labels.location}</a>
+                <a className="underline" href={place.reviews}>{place.labels.reviews}</a>
+                <span>{place.access}</span>
+              </div>
+              <img
+                src={place.image}
+                alt={place.name}
+                className="w-full aspect-[16/9] object-cover rounded-xl mb-5"
+                fetchPriority="high"
+              />
+              <p className="mb-8 text-sm text-[var(--text-secondary)]">
+                <a className="underline" href={place.source}>{place.labels.contact}</a>
+                {place.management && <> · {place.managementLabel} {place.management}</>}
+              </p>
+              <section className="rounded-xl border border-[var(--border-color)] bg-[var(--bg-secondary)] p-5 mb-10">
+                <h2 className="font-display text-2xl font-semibold mb-3">{place.labels.info}</h2>
+                <dl className="grid gap-4 sm:grid-cols-2">
+                  <div><dt className="font-semibold">{place.labels.area}</dt><dd>{place.address}</dd></div>
+                  <div><dt className="font-semibold">{place.labels.access}</dt><dd>{place.access}</dd></div>
+                  <div><dt className="font-semibold">{place.labels.transport}</dt><dd>{place.details.transport}</dd></div>
+                  <div><dt className="font-semibold">{place.category}</dt><dd><a className="underline" href={place.source}>{place.name}</a></dd></div>
+                </dl>
+              </section>
+            </>
+          )}
 
           <div className="space-y-10">
             {content.sections.map((section) => (
@@ -110,7 +157,37 @@ export default function TopicPage({
             ))}
           </div>
 
-          {content.faq.length > 0 && (
+          {place && (
+            <div className="space-y-8 mt-10 text-[var(--text-secondary)]">
+              {[
+                [place.labels.tips, place.tips],
+                [place.labels.photos, place.photo],
+                [place.labels.stay, place.details.stay],
+              ].map(([title, body]) => (
+                <section key={title}>
+                  <h2 className="font-display text-2xl font-semibold mb-3">{title}</h2>
+                  <p>{body}</p>
+                </section>
+              ))}
+              <section>
+                <h2 className="font-display text-2xl font-semibold mb-3">{place.labels.route}</h2>
+                <ol className="list-decimal pl-6 space-y-2">
+                  {place.details.steps.map((step) => <li key={step}>{step}</li>)}
+                </ol>
+              </section>
+              <section>
+                <h2 className="font-display text-2xl font-semibold mb-3">{place.labels.reviews}</h2>
+                <a href={place.reviews} className="underline">{place.name} · Google Maps</a>
+              </section>
+              <section>
+                <h2 className="font-display text-2xl font-semibold mb-3">{place.labels.transport}</h2>
+                <p className="mb-2">{place.address}</p>
+                <a href={place.maps} className="underline">{place.labels.map}</a>
+              </section>
+            </div>
+          )}
+
+          {faq.length > 0 && (
             <section className="mt-12">
               <h2
                 className="font-display text-2xl font-semibold mb-4"
@@ -119,7 +196,7 @@ export default function TopicPage({
                 {locale === 'gl' ? 'Preguntas frecuentes' : locale === 'en' ? 'Frequently asked questions' : 'Preguntas frecuentes'}
               </h2>
               <div className="space-y-3">
-                {content.faq.map((f, i) => (
+                {faq.map((f, i) => (
                   <details
                     key={i}
                     className="rounded-lg border p-4"
@@ -129,7 +206,9 @@ export default function TopicPage({
                       {f.question}
                     </summary>
                     <p className="mt-3 text-base leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
-                      {f.answer}
+                      {f.answer}{place && f.question === place.details.questions[4] && (
+                      <> · <a className="underline" href={place.reviews}>{place.name}</a></>
+                    )}
                     </p>
                   </details>
                 ))}
@@ -165,12 +244,14 @@ export default function TopicPage({
             </section>
           )}
 
-          <p className="mt-12 text-xs leading-relaxed" style={{ color: 'var(--text-muted)' }}>
+          <a className="inline-block mt-10 underline" href={`/${locale}/cerca`}>{nearbyLabel[locale]}</a>
+
+          {!place && <p className="mt-12 text-xs leading-relaxed" style={{ color: 'var(--text-muted)' }}>
             {INDEPENDENT_NOTE[locale]}
-          </p>
-          <p className="mt-2 text-xs" style={{ color: 'var(--text-muted)' }}>
+          </p>}
+          {!place && <p className="mt-2 text-xs" style={{ color: 'var(--text-muted)' }}>
             {UPDATED_LABEL[locale]}: {content.updated}.
-          </p>
+          </p>}
         </div>
       </article>
     </>

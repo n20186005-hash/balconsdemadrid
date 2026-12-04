@@ -29,6 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Home + legal pages
   addEntry('');
+  addEntry('/cerca');
   LEGAL.forEach((p) => addEntry(`/${p}`));
 
   // Topic pages

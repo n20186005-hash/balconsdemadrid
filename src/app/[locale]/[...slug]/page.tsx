@@ -1,3 +1,6 @@
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import { getNearbyPlace } from '@/lib/nearby';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import { getTopic, topicSlugs, getRelated } from '@/lib/topics';
@@ -24,6 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
   const content = getTopic(slugStr, locale as TopicLocale);
   if (!content) return {};
 
+  const place = getNearbyPlace(slugStr, locale as TopicLocale);
   const selfUrl = `${BASE_URL}/${locale}/${slugStr}`;
   const glUrl = `${BASE_URL}/gl/${slugStr}`;
   const enUrl = `${BASE_URL}/en/${slugStr}`;
@@ -49,7 +53,9 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
       description: content.description,
       url: selfUrl,
       type: 'article',
+      images: place ? [{ url: place.image, alt: place.name }] : undefined,
     },
+    twitter: place ? { card: 'summary_large_image', title: content.title, description: content.description, images: [place.image] } : undefined,
     robots: {
       index: true,
       follow: true,
@@ -74,7 +80,9 @@ export default async function TopicRoute({
   const entityName = 'Balcones de Madrid';
 
   return (
-    <main>
+    <>
+    <Header solid />
+    <main className="pt-16">
       <TopicPage
         content={content}
         locale={locale as TopicLocale}
@@ -84,5 +92,7 @@ export default async function TopicRoute({
         entityName={entityName}
       />
     </main>
+    <Footer />
+    </>
   );
 }
