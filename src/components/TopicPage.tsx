@@ -114,7 +114,7 @@ export default function TopicPage({
           {place && (
             <>
               <div className="flex flex-wrap gap-x-5 gap-y-2 mb-5 text-sm">
-                <a className="underline" href={place.maps}>{place.labels.location}</a>
+                <a className="underline" href={place.maps}>{place.name} · Google Maps</a>
                 <a className="underline" href={place.reviews}>{place.labels.reviews}</a>
                 <span>{place.access}</span>
               </div>
@@ -124,10 +124,16 @@ export default function TopicPage({
                 className="w-full aspect-[16/9] object-cover rounded-xl mb-5"
                 fetchPriority="high"
               />
-              <p className="mb-8 text-sm text-[var(--text-secondary)]">
-                <a className="underline" href={place.source}>{place.labels.contact}</a>
-                {place.management && <> · {place.managementLabel} {place.management}</>}
-              </p>
+              <section className="mb-10 rounded-xl border border-[var(--border-color)] bg-[var(--bg-secondary)] p-5 sm:p-6">
+                <h2 className="font-display text-2xl font-semibold mb-3">{place.aboutTitle}</h2>
+                {place.management && (
+                  <p className="mb-2 font-semibold">
+                    {place.managementLabel} · <a className="underline" href={place.managementSource}>{place.management}</a>
+                  </p>
+                )}
+                <p className="leading-relaxed text-[var(--text-secondary)]">{place.background}</p>
+                <a className="inline-block mt-3 underline text-sm" href={place.source}>{place.labels.contact}</a>
+              </section>
               <section className="rounded-xl border border-[var(--border-color)] bg-[var(--bg-secondary)] p-5 mb-10">
                 <h2 className="font-display text-2xl font-semibold mb-3">{place.labels.info}</h2>
                 <dl className="grid gap-4 sm:grid-cols-2">
@@ -182,7 +188,7 @@ export default function TopicPage({
               <section>
                 <h2 className="font-display text-2xl font-semibold mb-3">{place.labels.transport}</h2>
                 <p className="mb-2">{place.address}</p>
-                <a href={place.maps} className="underline">{place.labels.map}</a>
+                <a href={place.directions} className="underline">{place.labels.map} · {place.name}</a>
               </section>
             </div>
           )}

@@ -116,10 +116,17 @@ export function getNearbyPlace(slug: string, locale: TopicLocale) {
   }
   const [tips, photo] = advice[place.kind as keyof typeof advice][locale];
   const mapBase = 'https://www.google.com/maps';
-  const maps = `${mapBase}/dir/?api=1&destination=${place.geo.join(',')}`;
-  const reviews = `${mapBase}/search/?api=1&query=${encodeURIComponent(`${place.name}, ${place.address}`)}`;
+  const maps = `${mapBase}/search/?api=1&query=${encodeURIComponent(`${place.name}, ${place.address}`)}`;
+  const directions = `${mapBase}/dir/?api=1&destination=${place.geo.join(',')}`;
+  const reviews = maps;
   const operators: Record<string, string> = {
     'cerca/mirador-de-castro': 'Camping Canón do Sil',
+    'cerca/mirador-de-a-cividade': 'Concello de Sober',
+    'cerca/mirador-pena-do-castelo': 'Concello de Sober',
+    'cerca/museo-ferrocarril-galicia': 'Fundación dos Ferrocarrís de Galicia',
+    'cerca/rectoral-de-gundivos': 'Olería de Gundivós · Elías González',
+    'cerca/monasterio-san-vicente-do-pino': 'Paradores (hotel)',
+    'cerca/monasterio-de-santa-maria-xunqueira-de-espadanedo': 'Concello de Xunqueira de Espadanedo',
     'cerca/mirador-de-cadeiras': 'Concello de Sober',
     'cerca/mirador-de-santiorxo': 'Concello de Sober',
     'cerca/miradoiro-do-boqueirino': 'Concello de Sober',
@@ -128,7 +135,28 @@ export function getNearbyPlace(slug: string, locale: TopicLocale) {
   };
   const management = operators[slug];
   const managementLabel = { es: 'Gestión', gl: 'Xestión', en: 'Operator' }[locale];
-  return { ...place, name: placeName(place, locale), details, tips, photo, access, maps, reviews, labels: l, management, managementLabel, category: l[place.kind as keyof typeof advice] };
+  const name = placeName(place, locale);
+  const aboutTitle = { es: 'Sobre', gl: 'Sobre', en: 'About' }[locale] + ' ' + name;
+  const managementSource =
+    management === 'Concello de Sober' ? 'https://concellodesober.com/es/miradoiros/' :
+    slug === 'cerca/museo-ferrocarril-galicia' ? 'https://convenios.xunta.gal/consultaconvenios/busqueda-convenio/convenio/2026-1376' :
+    place.source;
+  const fieldNotes = place.heritage?.[locale] ?? place[locale];
+  const onsiteSteps = {
+    es: { view: 'Sigue el acceso señalizado hasta el mirador y recorre la zona de observación.', heritage: 'Empieza por el exterior para identificar la entrada y las partes del conjunto.', dock: 'Localiza el muelle de tu billete y baja hasta la zona de espera.', museum: 'Empieza por el recorrido de exposición antes de detenerte en las piezas.', nature: 'Entra por el sendero o acceso señalizado y deja el paso libre en las paradas.' },
+    gl: { view: 'Segue o acceso sinalizado ata o miradoiro e percorre a zona de observación.', heritage: 'Comeza polo exterior para identificar a entrada e as partes do conxunto.', dock: 'Localiza o peirao do billete e baixa ata a zona de espera.', museum: 'Comeza polo percorrido da exposición antes de parar nas pezas.', nature: 'Entra polo carreiro ou acceso sinalizado e deixa o paso libre nas paradas.' },
+    en: { view: 'Follow the signed approach to the lookout and explore the viewing area.', heritage: 'Start outside to identify the entrance and the parts of the complex.', dock: 'Find the pier named on your ticket and continue down to the waiting area.', museum: 'Start with the exhibition route before looking closely at individual pieces.', nature: 'Take the marked path or entrance and keep it clear when you stop.' },
+  };
+  const kind = place.kind as keyof typeof advice;
+  if (!place.existing) details.steps = [details.transport, onsiteSteps[locale][kind]];
+  const observationStart = fieldNotes.lastIndexOf('. ', fieldNotes.length - 2);
+  const observation = observationStart >= 0 ? fieldNotes.slice(observationStart + 2) : fieldNotes;
+  const background = observationStart >= 0 ? fieldNotes.slice(0, observationStart + 1) : fieldNotes;
+  const featuredPhoto = !place.existing && place.heritage ? observation : photo;
+  return {
+    ...place, name, aboutTitle, details, tips, photo: featuredPhoto, background, access, maps, directions, reviews,
+    labels: l, management, managementLabel, managementSource, category: l[kind],
+  };
 }
 
 export const NEW_NEARBY_TOPICS: TopicEntry[] = places.filter((p) => !p.existing).map((place) => {
@@ -147,7 +175,7 @@ export const NEW_NEARBY_TOPICS: TopicEntry[] = places.filter((p) => !p.existing)
       sections: [],
       faq: p.details.questions.map((question, i) => ({
         question,
-        answer: [p.details.transport, p.access, p[locale], p.tips, p.labels.reviews][i],
+        answer: [p.details.transport, p.access, p.photo, p.tips, p.labels.reviews][i],
       })),
       related,
       updated: '',

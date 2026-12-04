@@ -1,4 +1,4 @@
-import { nearbyLabel, NEW_NEARBY_TOPICS } from '@/lib/nearby';
+import { getNearbyPlace, nearbyLabel, NEW_NEARBY_TOPICS } from '@/lib/nearby';
 import { TOPICS } from '@/lib/topics';
 import type { TopicLocale } from '@/lib/topic-types';
 
@@ -48,13 +48,27 @@ export default function TopicLinks({ locale }: { locale: TopicLocale }) {
               : 'Información práctica e independiente para organizar tu visita a los Balcones de Madrid y los alrededores.'}
         </p>
 
-        <a
-          href={`/${locale}/cerca`}
-          className="inline-block rounded-lg border px-4 py-3 mb-8 font-semibold hover:underline"
-          style={{ color: 'var(--accent)', borderColor: 'var(--border-color)' }}
-        >
-          {nearbyLabel[locale]}
-        </a>
+        <section className="mb-10" aria-labelledby="nearby-heading">
+          <h3 id="nearby-heading" className="font-display text-xl font-semibold mb-4">
+            {nearbyLabel[locale]}
+          </h3>
+          <ul className="grid gap-3 sm:grid-cols-2 mb-4">
+            {['cerca/mirador-de-la-columna', 'cerca/mirador-de-santiorxo',
+              'cerca/monasterio-de-san-pedro-de-rocas', 'cerca/rectoral-de-gundivos'].map((slug) => {
+              const place = getNearbyPlace(slug, locale)!;
+              return (
+                <li key={slug}>
+                  <a className="block rounded-lg border border-[var(--border-color)] bg-[var(--bg-tertiary)] px-4 py-3 hover:underline" href={`/${locale}/${slug}`}>
+                    {place.name}
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+          <a className="inline-block font-semibold underline text-[var(--accent)]" href={`/${locale}/cerca`}>
+            {{ es: 'Ver todos los lugares', gl: 'Ver todos os lugares', en: 'See all nearby places' }[locale]}
+          </a>
+        </section>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
           {groups.map((group) => (
             <div key={group}>

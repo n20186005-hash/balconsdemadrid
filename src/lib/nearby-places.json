@@ -18,10 +18,15 @@
     "en": "A dirt path through chestnuts and oaks opens onto the Sil's last bend in Parada de Sil.",
     "image": "https://turismo.ribeirasacra.org/cgmlImg/8717-amlzfae/imageMultimediaLarge/Miradoiro_da_Columna_1_.JPG",
     "approach": [
-      "Desde Parada de Sil, toma la OU-0508. Cerca del kilómetro 5, aparca en la explanada habilitada y continúa unos 200 m por el camino de tierra.",
-      "Desde Parada de Sil, toma a OU-0508. Preto do quilómetro 5, aparca na explanada habilitada e continúa uns 200 m polo camiño de terra.",
-      "From Parada de Sil, take the OU-0508. Use the designated pull-off about 5 km out of town, then follow the dirt path for about 200 m."
-    ]
+      "Aparca en la explanada después de unos 5 km por la OU-0508 y sigue el sendero de tierra unos 200 m.",
+      "Aparca na explanada despois duns 5 km pola OU-0508 e segue o carreiro de terra uns 200 m.",
+      "Use the pull-off after about 5 km on the OU-0508 and follow the dirt path for about 200 m."
+    ],
+    "heritage": {
+      "es": "Entre robles y castaños, el Picotiño se abre al último meandro del Sil en Parada de Sil. Usa los árboles del acceso para enmarcar la curva antes de acercarte al mirador.",
+      "gl": "Entre carballos e castiñeiros, o Picotiño ábrese ao último meandro do Sil en Parada de Sil. Usa as árbores do acceso para enmarcar a curva antes de achegarte ao miradoiro.",
+      "en": "Among oaks and chestnuts, Picotiño opens onto the Sil's last bend in Parada de Sil. Frame the curve with trees on the approach before heading to the lookout."
+    }
   },
   {
     "name": "Mirador de A Cividade",
@@ -40,7 +45,17 @@
     "es": "La plataforma de acero de A Cividade en Sober da una perspectiva abierta sobre el embalse de Santo Estevo.",
     "gl": "A plataforma de aceiro da Cividade en Sober ofrece unha vista aberta sobre o encoro de Santo Estevo.",
     "en": "A Cividade's steel platform in Sober looks out across the Santo Estevo reservoir.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/9137-aoarhzc/imageMultimediaLarge/Mirador_Cividade-1.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9137-aoarhzc/imageMultimediaLarge/Mirador_Cividade-1.jpg",
+    "heritage": {
+      "es": "El proyecto nació en 2007 a partir de una iniciativa del Centro Galego de Arte Contemporánea. La plataforma, abierta en 2012, coloca una pieza de acero sobre la pendiente del embalse. Fotografía primero la estructura de perfil para mostrar su relación con la ladera.",
+      "gl": "O proxecto naceu en 2007 a partir dunha iniciativa do Centro Galego de Arte Contemporánea. A plataforma, aberta en 2012, coloca unha peza de aceiro sobre a pendente do encoro. Fotografa primeiro a estrutura de perfil para mostrar a súa relación coa ladeira.",
+      "en": "The project began in 2007 with an initiative from the Galician Centre for Contemporary Art. The steel platform opened in 2012 above the reservoir's steep slope. Photograph it from the side first to show how it sits on the hillside."
+    },
+    "approach": [
+      "Ve por la LU-P-5903 hasta el desvío de Santa Marta hacia Bolmente. Desde Bolmente quedan unos 5 km de asfalto y pista forestal.",
+      "Vai pola LU-P-5903 ata o desvío de Santa Marta cara a Bolmente. Desde Bolmente quedan uns 5 km de asfalto e pista forestal.",
+      "Take the LU-P-5903 to the Santa Marta turn for Bolmente. Beyond Bolmente, the last roughly 5 km mix tarmac with forest track."
+    ]
   },
   {
     "name": "Mirador de Triguás",
@@ -59,7 +74,17 @@
     "es": "La ermita y el alto de Triguás permiten combinar patrimonio rural y vistas desde la montaña.",
     "gl": "A ermida e o alto de Triguás permiten combinar patrimonio rural e vistas desde a montaña.",
     "en": "The chapel and summit at Triguás pair rural heritage with a mountain panorama.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/8960-aerngwz/imageMultimediaLarge/Miradoiro_de_Triguas_2_.JPG"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8960-aerngwz/imageMultimediaLarge/Miradoiro_de_Triguas_2_.JPG",
+    "heritage": {
+      "es": "La ermita de Triguás fue punto de reunión de una romería del Dulce Nombre de María. Detente junto a la ermita antes de subir al panorama de montaña para situar el antiguo lugar de encuentro.",
+      "gl": "A ermida de Triguás foi punto de encontro dunha romaría do Doce Nome de María. Para xunto á ermida antes de subir ao panorama de montaña para situar o antigo lugar de encontro.",
+      "en": "Triguás chapel was a gathering place for a pilgrimage honouring the Holy Name of Mary. Pause by the chapel before heading to the mountain view to understand where people gathered."
+    },
+    "approach": [
+      "Desde Parada toma la OU-0604 hacia Vilariño Frío. Sigue el desvío señalizado tras unos 6 km. El último tramo tiene unos 700 m sin asfaltar.",
+      "Desde Parada toma a OU-0604 cara a Vilariño Frío. Sigue o desvío sinalizado tras uns 6 km. O último treito ten uns 700 m sen asfaltar.",
+      "From Parada take the OU-0604 towards Vilariño Frío and follow the signed turn after about 6 km. The final section includes about 700 m of unpaved track."
+    ]
   },
   {
     "name": "Mirador de Cadeiras",
@@ -78,7 +103,17 @@
     "es": "Desde el entorno del santuario de Cadeiras destacan las paredes de Parada de Sil y el valle hacia Castro Caldelas.",
     "gl": "Desde a contorna do santuario de Cadeiras destacan as paredes de Parada de Sil e o val cara a Castro Caldelas.",
     "en": "From beside Cadeiras sanctuary, look across to the cliffs of Parada de Sil and the valley towards Castro Caldelas.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/9179-adequkh/imageMultimediaLarge/Mirador_de_Cadeiras-1.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9179-adequkh/imageMultimediaLarge/Mirador_de_Cadeiras-1.jpg",
+    "heritage": {
+      "es": "El paseo entre el santuario y el mirador conecta dos formas de leer Cadeiras: el conjunto religioso en la meseta y las paredes de Parada de Sil enfrente. En el mirador, sigue con la vista el valle hacia Castro Caldelas.",
+      "gl": "O paseo entre o santuario e o miradoiro conecta dúas formas de ler Cadeiras: o conxunto relixioso na chaira e as paredes de Parada de Sil enfronte. No miradoiro, segue coa vista o val cara a Castro Caldelas.",
+      "en": "The walk from the sanctuary pairs two views of Cadeiras: the religious buildings on the plateau and the cliffs of Parada de Sil opposite. At the lookout follow the valley towards Castro Caldelas."
+    },
+    "approach": [
+      "En la LU-P-5903 toma el desvío del santuario cerca del km 7. Aparca junto al santuario y camina los últimos 200 m.",
+      "Na LU-P-5903 toma o desvío do santuario preto do km 7. Aparca xunto ao santuario e camiña os últimos 200 m.",
+      "Turn off the LU-P-5903 for the sanctuary near kilometre 7. Park beside it and walk the last 200 m."
+    ]
   },
   {
     "name": "Mirador de Santiorxo",
@@ -97,7 +132,17 @@
     "es": "Busca Santa Cristina entre los castaños de la orilla opuesta y usa el monasterio como referencia para leer el cañón.",
     "gl": "Busca Santa Cristina entre os castiñeiros da outra beira e usa o mosteiro como referencia para ler o canón.",
     "en": "Pick out Santa Cristina among the chestnuts on the far bank and use the monastery to orient yourself in the canyon.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/9149-anlyzsv/imageMultimediaLarge/Mirador_Santiorxo-1_fdmi9149.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9149-anlyzsv/imageMultimediaLarge/Mirador_Santiorxo-1_fdmi9149.jpg",
+    "heritage": {
+      "es": "La ladera de enfrente guarda el monasterio benedictino de Santa Cristina. Localiza primero el claro entre los castaños con la vista y usa un teleobjetivo para separar el edificio del bosque.",
+      "gl": "A ladeira de enfronte garda o mosteiro beneditino de Santa Cristina. Localiza primeiro o claro entre os castiñeiros e usa un teleobxectivo para separar o edificio do bosque.",
+      "en": "The opposite slope hides the Benedictine monastery of Santa Cristina. Find the clearing in the chestnuts first, then use a telephoto lens to isolate the building from the woods."
+    },
+    "approach": [
+      "Sal de Sober por la LU-P-5903 y toma el desvío a la derecha hacia Santiorxo después de Barreiros.",
+      "Sae de Sober pola LU-P-5903 e toma o desvío á dereita cara a Santiorxo despois de Barreiros.",
+      "Leave Sober on the LU-P-5903 and take the right turn for Santiorxo after Barreiros."
+    ]
   },
   {
     "name": "Mirador de O Boqueiriño",
@@ -116,7 +161,17 @@
     "es": "El tramo final alterna asfalto y pista forestal. Desde la plataforma, el monasterio de Santa Cristina asoma entre los árboles enfrente.",
     "gl": "O treito final alterna asfalto e pista forestal. Desde a plataforma, o mosteiro de Santa Cristina asoma entre as árbores da outra beira.",
     "en": "The final approach mixes tarmac and forest track. From the platform, Santa Cristina monastery peeks through trees on the far bank.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/9131-adbhwbq/imageMultimediaLarge/Mirador_Boqueirino-1.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9131-adbhwbq/imageMultimediaLarge/Mirador_Boqueirino-1.jpg",
+    "heritage": {
+      "es": "Bolmente da acceso a una vista longitudinal del cañón. Compón la foto con el cauce en diagonal y deja la ladera boscosa de Santa Cristina en el encuadre para mostrar la profundidad.",
+      "gl": "Bolmente dá acceso a unha vista ao longo do canón. Compón a foto co leito en diagonal e deixa a ladeira boscosa de Santa Cristina no encadre para mostrar a profundidade.",
+      "en": "Bolmente leads to a view along the canyon. Set the river diagonally in the frame and include the wooded Santa Cristina slope to show the depth."
+    },
+    "approach": [
+      "En Santa Marta sal de la LU-P-5903 hacia Bolmente. Sigue las señales durante unos 2 km desde la aldea por firme mixto.",
+      "En Santa Marta sae da LU-P-5903 cara a Bolmente. Sigue os sinais durante uns 2 km desde a aldea por firme mixto.",
+      "At Santa Marta leave the LU-P-5903 for Bolmente. Follow signs for about 2 km beyond the village on mixed surfaces."
+    ]
   },
   {
     "name": "Mirador de A Galeana",
@@ -135,7 +190,17 @@
     "es": "Entre Cristosende y Pedra do Sol, abre la vista sobre el valle del Mao y su desembocadura junto a Barxacova.",
     "gl": "Entre Cristosende e Pedra do Sol, abre a vista sobre o val do Mao e a súa desembocadura xunto a Barxacova.",
     "en": "Between Cristosende and Pedra do Sol, look over the Mao valley to its confluence beside Barxacova.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/74-abqvxal/imageMultimediaLarge/IMAGE_020.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/74-abqvxal/imageMultimediaLarge/IMAGE_020.jpg",
+    "heritage": {
+      "es": "La Galeana ayuda a entender cómo encajan los valles del Mao y del Sil. Busca la aldea de Barxacova abajo y San Lourenzo en la vertiente opuesta para situar las dos escalas del paisaje.",
+      "gl": "A Galeana axuda a entender como encaixan os vales do Mao e do Sil. Busca a aldea de Barxacova abaixo e San Lourenzo na outra vertente para situar as dúas escalas da paisaxe.",
+      "en": "A Galeana shows how the Mao and Sil valleys meet. Pick out Barxacova below and San Lourenzo on the opposite slope for two different scales in the same view."
+    },
+    "approach": [
+      "Sigue la OU-0606 desde A Teixeira y gira hacia Parada de Sil en Pedra do Sol. El mirador está a alrededor de 1 km.",
+      "Segue a OU-0606 desde A Teixeira e xira cara a Parada de Sil en Pedra do Sol. O miradoiro está a arredor de 1 km.",
+      "Take the OU-0606 from A Teixeira and turn towards Parada de Sil at Pedra do Sol. The viewpoint is about 1 km ahead."
+    ]
   },
   {
     "name": "Mirador de Soutochao",
@@ -154,7 +219,17 @@
     "es": "El monumento al vendimiador y los bancales de Doade muestran cómo se trabaja una ladera de la subzona de Amandi.",
     "gl": "O monumento ao vendimador e os socalcos de Doade amosan como se traballa unha ladeira da subzona de Amandi.",
     "en": "The grape picker monument and Doade's vineyard terraces show how vines are tended on the slopes of Amandi.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/9165-apsuuuo/imageMultimediaLarge/Mirador_Soutochao-1.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9165-apsuuuo/imageMultimediaLarge/Mirador_Soutochao-1.jpg",
+    "heritage": {
+      "es": "Los socalcos hacen visible el trabajo vitícola de Amandi. Mira cómo los muros escalonan la pendiente y encuadra el monumento al vendimiador con las terrazas detrás.",
+      "gl": "Os socalcos fan visible o traballo vitícola de Amandi. Mira como os muros escalonan a pendente e encadra o monumento ao vendimador cos socalcos detrás.",
+      "en": "Amandi's terraces make the work of growing grapes on steep land visible. Follow the retaining walls down the slope and frame the grape picker monument with the terraces behind it."
+    },
+    "approach": [
+      "Desde Doade toma la LU-903 hacia Castro Caldelas. Cerca de 1 km después, aparca a la derecha y sigue unos 200 m a pie.",
+      "Desde Doade toma a LU-903 cara a Castro Caldelas. Preto de 1 km despois, aparca á dereita e segue uns 200 m a pé.",
+      "From Doade take the LU-903 towards Castro Caldelas. About 1 km along, park on the right and walk the last 200 m."
+    ]
   },
   {
     "name": "Mirador de As Penas de Matacás",
@@ -173,7 +248,17 @@
     "es": "Desde la ladera de Ourense se ven al otro lado del Sil los viñedos de Amandi, ya en Lugo.",
     "gl": "Desde a ladeira de Ourense vense na outra beira do Sil os viñedos de Amandi, xa en Lugo.",
     "en": "Look from the Ourense slope across the Sil to the Amandi vineyards in Lugo.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/8436-anyctls/imageMultimediaLarge/Mirador_Matacas-11.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8436-anyctls/imageMultimediaLarge/Mirador_Matacas-11.jpg",
+    "heritage": {
+      "es": "Aquí el Sil separa Lugo de Ourense. Para distinguir las orillas, busca los viñedos de Amandi al norte, Abeleda del lado de Ourense y los embarcaderos abajo.",
+      "gl": "Aquí o Sil separa Lugo de Ourense. Para distinguir as beiras, busca as viñas de Amandi ao norte, Abeleda do lado de Ourense e os embarcadoiros abaixo.",
+      "en": "Here the Sil separates Lugo from Ourense. To distinguish the banks, locate the Amandi vineyards to the north, Abeleda on the Ourense side and the landings below."
+    },
+    "approach": [
+      "Sal de Castro Caldelas por la OU-903 hasta Abeleda y toma el desvío señalizado a la derecha.",
+      "Sae de Castro Caldelas pola OU-903 ata Abeleda e toma o desvío sinalizado á dereita.",
+      "Take the OU-903 from Castro Caldelas to Abeleda and follow the signed right turn."
+    ]
   },
   {
     "name": "Mirador de Penedos do Castro",
@@ -192,7 +277,17 @@
     "es": "Desde Pombar un sendero de unos 300 metros asciende hacia los peñascos que enmarcan Santo Estevo.",
     "gl": "Desde Pombar un carreiro duns 300 metros sobe cara aos penedos que enmarcan Santo Estevo.",
     "en": "A roughly 300-metre path from Pombar leads to rocky outcrops framing Santo Estevo.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/8748-asoxolt/imageMultimediaLarge/Miradoiro_de_Penedos_de_Castro_3_.JPG"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8748-asoxolt/imageMultimediaLarge/Miradoiro_de_Penedos_de_Castro_3_.JPG",
+    "heritage": {
+      "es": "Los bloques de roca de Pombar dan escala al conjunto de Santo Estevo. Desde el recorrido señalizado, deja una roca en primer plano y sitúa el monasterio en el centro de la imagen.",
+      "gl": "Os bloques de rocha de Pombar dan escala ao conxunto de Santo Estevo. Desde o percorrido sinalizado, deixa unha rocha en primeiro plano e sitúa o mosteiro no centro da imaxe.",
+      "en": "Pombar's rock outcrops give scale to Santo Estevo. From the marked route, keep a rock in the foreground and place the monastery in the middle of the image."
+    },
+    "approach": [
+      "Cerca del km 16 de la OU-0508, gira hacia Paradela y usa el aparcamiento junto al edificio. Sigue el sendero señalizado unos 300 m.",
+      "Preto do km 16 da OU-0508, xira cara a Paradela e usa o aparcadoiro xunto ao edificio. Sigue o carreiro sinalizado uns 300 m.",
+      "Near kilometre 16 of the OU-0508, turn towards Paradela and park beside the building. Follow the signed trail for about 300 m."
+    ]
   },
   {
     "name": "Mirador de Moura",
@@ -211,7 +306,17 @@
     "es": "Compara la ladera de Santo Estevo, cubierta de robles y castaños, con la de Pombeiro al otro lado.",
     "gl": "Compara a ladeira de Santo Estevo, cuberta de carballos e castiñeiros, coa de Pombeiro na outra beira.",
     "en": "Compare the oak and chestnut woods around Santo Estevo with the slope of Pombeiro across the river.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/8738-amhwaeo/imageMultimediaLarge/Miradoiro_de_Moura_4_.JPG"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8738-amhwaeo/imageMultimediaLarge/Miradoiro_de_Moura_4_.JPG",
+    "heritage": {
+      "es": "Moura enlaza con la vista dos antiguos enclaves monásticos, Santo Estevo y Pombeiro. Busca también San Cosmede, situado por encima del ferrocarril de la orilla lucense.",
+      "gl": "Moura enlaza coa vista dous antigos enclaves monásticos, Santo Estevo e Pombeiro. Busca tamén San Cosmede, por riba do ferrocarril da beira lucense.",
+      "en": "Moura brings two former monastic sites into view, Santo Estevo and Pombeiro. Look as well for San Cosmede above the railway on the Lugo bank."
+    },
+    "approach": [
+      "Desde Luíntra toma la OU-0508 y gira hacia Moura junto al campo de fútbol. En Moura sigue las señales y termina por unos 200 m de pista de tierra.",
+      "Desde Luíntra toma a OU-0508 e xira cara a Moura xunto ao campo de fútbol. En Moura sigue os sinais e remata por uns 200 m de pista de terra.",
+      "From Luíntra take the OU-0508 and turn for Moura at the football ground. In Moura follow the signs and finish with about 200 m on a dirt track."
+    ]
   },
   {
     "name": "Mirador de Pena do Castelo",
@@ -230,7 +335,17 @@
     "es": "Desde lo alto de Doade, los bancales se escalonan bajo el mirador hasta el cauce del Sil.",
     "gl": "Desde o alto de Doade, os socalcos baixan baixo o miradoiro ata o leito do Sil.",
     "en": "From above Doade, vineyard terraces step down below the viewpoint to the Sil.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/9155-ayahtma/imageMultimediaLarge/Mirador_Pena_do_Castelo-7.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9155-ayahtma/imageMultimediaLarge/Mirador_Pena_do_Castelo-7.jpg",
+    "heritage": {
+      "es": "En este promontorio hubo un asentamiento castreño. Hoy, la altura permite mirar hacia los bancales de Doade. Encuadra los muros de piedra en diagonal para mostrar cómo se acomodan al relieve.",
+      "gl": "Neste promontorio houbo un asentamento castrexo. Hoxe, a altura permite mirar cara aos socalcos de Doade. Encadra os muros de pedra en diagonal para amosar como se acomodan ao relevo.",
+      "en": "A hillfort settlement once stood on this promontory. Today, the height gives a view down to Doade's terraces. Frame the stone walls diagonally to show how they follow the terrain."
+    },
+    "approach": [
+      "En Doade sigue de frente al cruzar la LU-903. Toma el desvío señalizado hacia la pista de tierra y sigue a pie desde la explanada habilitada.",
+      "En Doade segue de fronte ao cruzar a LU-903. Toma o desvío sinalizado cara á pista de terra e segue a pé desde a explanada habilitada.",
+      "In Doade, go straight at the LU-903 crossing. Follow the signed turn onto the dirt track and continue on foot from the designated pull-off."
+    ]
   },
   {
     "name": "Mirador do Duque",
@@ -249,7 +364,17 @@
     "es": "La subida señalizada desde la LU-903 lleva al punto panorámico de la vertiente lucense, por encima del corredor fluvial del Sil.",
     "gl": "A subida sinalizada desde a LU-903 leva ao punto panorámico da vertente lucense, por riba do corredor fluvial do Sil.",
     "en": "The signed climb from the LU-903 leads to a panoramic stop on the Lugo side of the Sil.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/7776-aaorerx/imageMultimediaLarge/Mirador_do_Duque_6_.JPG"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/7776-aaorerx/imageMultimediaLarge/Mirador_do_Duque_6_.JPG",
+    "heritage": {
+      "es": "El acceso desde Monforte se aparta de la carretera principal para buscar la altura sobre el Sil. Sitúa la línea del río en el tercio inferior de la foto para dejar espacio a las laderas.",
+      "gl": "O acceso desde Monforte afástase da estrada principal para buscar a altura sobre o Sil. Sitúa a liña do río no terzo inferior da foto para deixar espazo ás ladeiras.",
+      "en": "The approach from Monforte leaves the main road to climb above the Sil. Put the river in the lower third of a photograph to give space to the slopes."
+    },
+    "approach": [
+      "Sal de Monforte por la LU-903. Cerca del km 11 gira a la izquierda y sigue las indicaciones durante unos 4 km.",
+      "Sae de Monforte pola LU-903. Preto do km 11 xira á esquerda e segue os sinais durante uns 4 km.",
+      "Leave Monforte on the LU-903. Near kilometre 11, turn left and follow the signs for about 4 km."
+    ]
   },
   {
     "name": "Mirador do Cabo do Mundo",
@@ -268,7 +393,17 @@
     "es": "El Miño dibuja una amplia curva frente a San Mamede. Usa el punto de San Mamede para distinguirlo de Cabo do Mundo II, en Fontela.",
     "gl": "O Miño debuxa unha curva ampla fronte a San Mamede. Usa o punto de San Mamede para distinguilo de Cabo do Mundo II, en Fontela.",
     "en": "The Miño makes a broad bend below San Mamede. Use the San Mamede pin to distinguish this stop from Cabo do Mundo II in Fontela.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/14618-aqodfmv/imageMultimediaLarge/Miradoiro_de_Cabo_do_Mundo_-_Panoramica.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/14618-aqodfmv/imageMultimediaLarge/Miradoiro_de_Cabo_do_Mundo_-_Panoramica.jpg",
+    "heritage": {
+      "es": "El interés de San Mamede está en la curva del Miño y la península de enfrente. Abre el encuadre para recoger los dos brazos de agua y distinguir el meandro del tramo recto del río.",
+      "gl": "O interese de San Mamede está na curva do Miño e na península de enfronte. Abre o encadre para recoller os dous brazos de auga e distinguir o meandro do treito recto do río.",
+      "en": "At San Mamede, the Miño curves around the peninsula opposite. Use a wide frame to capture both arms of water and distinguish the bend from the straight river reach."
+    },
+    "approach": [
+      "Desde Escairón toma la LU-P-4102 y sigue las señales hacia San Mamede. Desde el aparcamiento quedan unos 150 m a pie.",
+      "Desde Escairón toma a LU-P-4102 e segue os sinais cara a San Mamede. Desde o aparcadoiro quedan uns 150 m a pé.",
+      "From Escairón take the LU-P-4102 and follow signs for San Mamede. Walk the last roughly 150 m from the parking area."
+    ]
   },
   {
     "name": "Embarcadero de Santo Estevo",
@@ -287,7 +422,17 @@
     "es": "El acceso a pie desde los estacionamientos de Loureiro baja al Sil, donde se embarca para ver el cañón desde el agua.",
     "gl": "O acceso a pé desde os aparcadoiros de Loureiro baixa ao Sil, onde se embarca para ver o canón desde a auga.",
     "en": "Walk down from the Loureiro parking areas to board on the Sil and look up at the canyon walls from the water.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/8536-almskob/imageMultimediaLarge/Embarcadoiro_de_Santo_Estevo_3_.JPG"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8536-almskob/imageMultimediaLarge/Embarcadoiro_de_Santo_Estevo_3_.JPG",
+    "heritage": {
+      "es": "El punto de embarque en Loureiro permite observar el cañón a ras de agua. La escala cambia enseguida: desde la zona de espera, usa un barco en el encuadre para mostrar la altura de las paredes.",
+      "gl": "O punto de embarque en Loureiro permite observar o canón ao nivel da auga. A escala cambia axiña: desde a zona de espera, usa un barco no encadre para mostrar a altura das paredes.",
+      "en": "This landing at Loureiro gives a water-level view of the canyon. From the waiting area, include a boat in the frame to show the height of the walls."
+    },
+    "approach": [
+      "Desde Luíntra sigue la OU-0508 hasta Loureiro y toma el desvío al muelle, unos 4 km más abajo. Deja el coche en los aparcamientos antes de bajar al embarque.",
+      "Desde Luíntra segue a OU-0508 ata Loureiro e toma o desvío ao peirao, uns 4 km máis abaixo. Deixa o coche nos aparcadoiros antes de baixar ao embarque.",
+      "From Luíntra follow the OU-0508 to Loureiro and turn for the pier about 4 km farther down. Use the designated parking before walking to the boarding area."
+    ]
   },
   {
     "name": "Embarcadoiro dos Chancís",
@@ -306,7 +451,17 @@
     "es": "Desde el aparcamiento alto, baja a las escaleras de piedra que llevan al embarcadero de Os Chancís.",
     "gl": "Desde o aparcadoiro alto, baixa ás escaleiras de pedra que levan ao embarcadoiro dos Chancís.",
     "en": "From the upper parking area, descend to the stone steps that lead to the Os Chancís landing.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/9115-apqtdsl/imageMultimediaLarge/Embarcadero_Os_Chancis-1.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/9115-apqtdsl/imageMultimediaLarge/Embarcadero_Os_Chancis-1.jpg",
+    "heritage": {
+      "es": "La bajada de piedra comparte espacio con el regato que forma una pequeña cascada antes de entrar en el Sil. Haz una pausa en un rellano amplio para encuadrar escalones, agua y ribera.",
+      "gl": "A baixada de pedra comparte espazo co regato que forma unha pequena fervenza antes de entrar no Sil. Fai unha pausa nun relanzo amplo para encadrar chanzos, auga e ribeira.",
+      "en": "A stream forms a small waterfall beside the stone descent before joining the Sil. Stop on a wide landing to frame steps, running water and riverbank together."
+    },
+    "approach": [
+      "Sal de Sober por la Rúa do Outeiro. Desde el aparcamiento alto camina unos 50 m hasta las escaleras de piedra y baja al muelle.",
+      "Sae de Sober pola Rúa do Outeiro. Desde o aparcadoiro alto camiña uns 50 m ata as escaleiras de pedra e baixa ao peirao.",
+      "Leave Sober via Rúa do Outeiro. From the upper car park, walk about 50 m to the stone stairs and descend to the pier."
+    ]
   },
   {
     "name": "Monasterio de San Pedro de Rocas",
@@ -325,7 +480,17 @@
     "es": "Las capillas excavadas en la roca y las sepulturas del conjunto explican el origen eremítico del lugar.",
     "gl": "As capelas escavadas na rocha e as sepulturas do conxunto explican a orixe eremítica do lugar.",
     "en": "Rock-cut chapels and graves give a sense of the site's beginnings as a retreat for hermits.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/38-acineos/imageMultimediaLarge/RS_S.Pedro_de_Rocas_interior__fdmi38.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/38-acineos/imageMultimediaLarge/RS_S.Pedro_de_Rocas_interior__fdmi38.jpg",
+    "heritage": {
+      "es": "Una inscripción fechada en 573 sitúa los orígenes de la comunidad. Las capillas y las sepulturas excavadas muestran cómo el granito formó parte de la arquitectura. Mira primero el encuentro de los huecos con la roca exterior.",
+      "gl": "Unha inscrición datada en 573 sitúa as orixes da comunidade. As capelas e as sepulturas escavadas amosan como o granito formou parte da arquitectura. Mira primeiro o encontro dos ocos coa rocha exterior.",
+      "en": "An inscription dated 573 marks the community's early history. The rock-cut chapels and graves show how granite became part of the architecture. Start where the openings meet the exposed rock."
+    },
+    "approach": [
+      "Desde Esgos ve hacia Tarreirigo y toma la OU-0509. Sigue los cruces señalizados hacia el monasterio y empieza por el conjunto exterior.",
+      "Desde Esgos vai cara a Tarreirigo e toma a OU-0509. Sigue os cruces sinalizados cara ao mosteiro e comeza polo conxunto exterior.",
+      "From Esgos head towards Tarreirigo and take the OU-0509. Follow the signed turns to the monastery and start with the exterior."
+    ]
   },
   {
     "name": "Monasterio de Santa María de Xunqueira de Espadanedo",
@@ -344,7 +509,17 @@
     "es": "En la Praza dos Amigos, el conjunto reúne una iglesia de tradición cisterciense y dependencias que hoy usa el concello.",
     "gl": "Na Praza dos Amigos, o conxunto reúne unha igrexa de tradición cisterciense e dependencias que hoxe usa o concello.",
     "en": "On Praza dos Amigos, the complex brings together a Cistercian church and buildings now used by the town council.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/2690-ascvnek/imageMultimediaLarge/dscf1872-600x450-1.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/2690-ascvnek/imageMultimediaLarge/dscf1872-600x450-1.jpg",
+    "heritage": {
+      "es": "El cenobio medieval pasó de la tradición benedictina al Císter a finales del siglo XII. En la iglesia quedan las tres naves y sus ábsides semicirculares. Recorre el exterior de la cabecera para apreciar la planta.",
+      "gl": "O cenobio medieval pasou da tradición beneditina ao Císter a finais do século XII. Na igrexa quedan as tres naves e as súas ábsidas semicirculares. Percorre o exterior da cabeceira para apreciar a planta.",
+      "en": "The medieval community moved from the Benedictine tradition to the Cistercian order in the late 12th century. The three aisles and rounded apses survive. Walk around the east end to make out the plan."
+    },
+    "approach": [
+      "Sal de la OU-536 hacia el centro y llega a la Praza dos Amigos. Desde la plaza sitúa la iglesia y el acceso a las dependencias municipales del conjunto.",
+      "Sae da OU-536 cara ao centro e chega á Praza dos Amigos. Desde a praza sitúa a igrexa e o acceso ás dependencias municipais do conxunto.",
+      "Leave the OU-536 for the village centre and reach Praza dos Amigos. Use the square to locate the church and the municipal part of the complex."
+    ]
   },
   {
     "name": "Rectoral de Gundivós",
@@ -363,7 +538,17 @@
     "es": "Una rectoral del siglo XVIII acoge el taller y centro de interpretación donde se explica la tradición alfarera de Gundivós.",
     "gl": "Unha reitoral do século XVIII acolle o obradoiro e centro de interpretación onde se explica a tradición oleira de Gundivós.",
     "en": "An eighteenth-century rectory houses a workshop and interpretation centre devoted to Gundivós pottery.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/2286-airvrgi/imageMultimediaLarge/Alfareria_Elias_Rectoral_de_Gundivos_interior_.JPG"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/2286-airvrgi/imageMultimediaLarge/Alfareria_Elias_Rectoral_de_Gundivos_interior_.JPG",
+    "heritage": {
+      "es": "La rectoral del XVIII reúne la arquitectura rural y la tradición alfarera de Gundivós. En el taller, compara las formas de las vasijas antiguas con las actuales y fíjate en las marcas del torno.",
+      "gl": "A reitoral do XVIII reúne a arquitectura rural e a tradición oleira de Gundivós. No obradoiro, compara as formas das vasillas antigas coas actuais e fíxate nas marcas do torno.",
+      "en": "The eighteenth-century rectory brings together rural architecture and the pottery tradition of Gundivós. Compare older and newer vessels in the workshop and look for marks left by the wheel."
+    },
+    "approach": [
+      "Desde Sober toma la LU-V-6031 hacia Monforte y sigue los carteles de Olería de Gundivós hasta la rectoral.",
+      "Desde Sober toma a LU-V-6031 cara a Monforte e segue os carteis de Olería de Gundivós ata a reitoral.",
+      "From Sober take the LU-V-6031 towards Monforte and follow signs for Olería de Gundivós to the rectory."
+    ]
   },
   {
     "name": "Cascada de Augacaída",
@@ -382,7 +567,17 @@
     "es": "La ruta por Marce permite juntar la caída de agua con un paseo de bosque en la vertiente del Miño.",
     "gl": "A ruta por Marce permite xuntar a caída de auga cun paseo de bosque na vertente do Miño.",
     "en": "The trail via Marce pairs the waterfall with a woodland walk on the Miño slopes.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/7765-arbtizb/imageMultimediaLarge/Augacaida_2_.JPG"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/7765-arbtizb/imageMultimediaLarge/Augacaida_2_.JPG",
+    "heritage": {
+      "es": "La cascada cae por una ladera del valle del Miño y se visita desde el sendero de Augacaída y el Castro de Marce. Para la foto busca un tramo firme del recorrido y encuadra la caída con la vegetación de las orillas.",
+      "gl": "A fervenza cae por unha ladeira do val do Miño e visítase desde o carreiro de Augacaída e o Castro de Marce. Para a foto busca un treito firme do percorrido e encadra a caída coa vexetación das beiras.",
+      "en": "The waterfall drops down a Miño valley slope and is reached from the Augacaída and Castro de Marce trail. Find a firm section of the path and frame the drop with the riverside greenery."
+    },
+    "approach": [
+      "Desde Pantón toma la N-120 hasta Guítara y sigue las indicaciones hacia Marce. En el inicio del sendero toma el ramal de la cascada y reserva tiempo para la subida de vuelta.",
+      "Desde Pantón toma a N-120 ata Guítara e segue os sinais cara a Marce. No inicio do carreiro toma o ramal da fervenza e reserva tempo para a subida de volta.",
+      "From Pantón take the N-120 to Guítara and follow signs for Marce. At the trailhead follow the waterfall branch and allow time for the climb back."
+    ]
   },
   {
     "name": "Museo del Ferrocarril de Galicia",
@@ -401,7 +596,17 @@
     "es": "El museo ferroviario cuenta cómo el tren transformó Monforte y utiliza instalaciones del antiguo nudo ferroviario.",
     "gl": "O museo ferroviario conta como o tren transformou Monforte e utiliza instalacións do antigo nó ferroviario.",
     "en": "The railway museum uses facilities from the former junction to show how the railways transformed Monforte.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/13565-anxfixx/imageMultimediaLarge/Museo_do_Ferrocarril_de_Galicia_1_.JPG"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/13565-anxfixx/imageMultimediaLarge/Museo_do_Ferrocarril_de_Galicia_1_.JPG",
+    "heritage": {
+      "es": "La conexión Madrid–A Coruña convirtió a Monforte en un nudo ferroviario en 1883. En la rotonda en herradura, sigue las vías radiales con la vista hasta el puente giratorio y observa cómo distribuía las locomotoras.",
+      "gl": "A conexión Madrid–A Coruña converteu Monforte nun nó ferroviario en 1883. Na rotonda en ferradura, segue as vías radiais coa vista ata a ponte xiratoria e observa como distribuía as locomotoras.",
+      "en": "The Madrid–A Coruña connection turned Monforte into a rail junction in 1883. In the horseshoe-shaped roundhouse, follow the radial tracks to the turntable and see how it moved locomotives between them."
+    },
+    "approach": [
+      "Desde la LU-633 entra por la rúa Juan Montes, cruza las vías por el paso habilitado y gira a la izquierda por la calle paralela al ferrocarril.",
+      "Desde a LU-633 entra pola rúa Juan Montes, cruza as vías polo paso habilitado e xira á esquerda pola rúa paralela ao ferrocarril.",
+      "From the LU-633 take Rúa Juan Montes, cross at the designated railway crossing and turn left onto the road running beside the tracks."
+    ]
   },
   {
     "name": "Monasterio de Santa María de Montederramo",
@@ -420,7 +625,17 @@
     "es": "El monasterio domina la plaza del pueblo y su documento fundacional recoge una de las primeras menciones a la Ribeira Sacra.",
     "gl": "O mosteiro domina a praza da vila e o seu documento fundacional recolle unha das primeiras mencións á Ribeira Sacra.",
     "en": "The monastery dominates the village square and its foundation document records an early mention of Ribeira Sacra.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/176-algscla/imageMultimediaLarge/RS_Sta.Maria_de_Montederramo_coro_.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/176-algscla/imageMultimediaLarge/RS_Sta.Maria_de_Montederramo_coro_.jpg",
+    "heritage": {
+      "es": "La carta fundacional de 1124 vincula el lugar con Teresa de Portugal. Detente en la plaza para apreciar la escala del conjunto y compara la fachada con el patio cuando esté abierto a la visita.",
+      "gl": "A carta fundacional de 1124 vincula o lugar con Teresa de Portugal. Para na praza para apreciar a escala do conxunto e compara a fachada co patio cando estea aberto á visita.",
+      "en": "The 1124 foundation charter links the site to Teresa of Portugal. Pause in the square to take in the scale of the buildings and compare the façade with the courtyard when it is open."
+    },
+    "approach": [
+      "Desde la OU-536 toma la OU-0602 en Leboreiro. Tras unos 5 km llega a Montederramo y busca el conjunto en la plaza central.",
+      "Desde a OU-536 toma a OU-0602 en Leboreiro. Tras uns 5 km chega a Montederramo e busca o conxunto na praza central.",
+      "From the OU-536 take the OU-0602 at Leboreiro. After about 5 km reach Montederramo and find the monastery on the main square."
+    ]
   },
   {
     "name": "Monasterio de San Salvador de Ferreira",
@@ -439,7 +654,17 @@
     "es": "El monasterio de Ferreira conserva vida monástica. La visita guiada da acceso a espacios como el claustro y la bodega-museo.",
     "gl": "O mosteiro de Ferreira conserva vida monástica. A visita guiada dá acceso a espazos como o claustro e a adega-museo.",
     "en": "Ferreira remains a working monastery. A guided visit takes in spaces such as the cloister and cellar museum.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/161-amrdnos/imageMultimediaLarge/Monasterio_Bernardas_de_Ferreira_interior_.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/161-amrdnos/imageMultimediaLarge/Monasterio_Bernardas_de_Ferreira_interior_.jpg",
+    "heritage": {
+      "es": "Ferreira conserva una comunidad monástica activa. La visita distingue la iglesia, el claustro y los espacios de trabajo cotidiano como la cocina y la bodega. Reserva la visita guiada si te interesan estos últimos.",
+      "gl": "Ferreira conserva unha comunidade monástica activa. A visita distingue a igrexa, o claustro e os espazos de traballo cotián como a cociña e a adega. Reserva a visita guiada se che interesan estes últimos.",
+      "en": "Ferreira has an active monastic community. The visit takes in the church, the cloister and working spaces such as the kitchen and cellar. Book the guided visit if you want to see the latter."
+    },
+    "approach": [
+      "Desde Ferreira de Pantón sigue la N-120a hacia Monforte. El monasterio queda a unos 500 m del núcleo, siguiendo las indicaciones.",
+      "Desde Ferreira de Pantón segue a N-120a cara a Monforte. O mosteiro queda a uns 500 m do núcleo, seguindo os sinais.",
+      "From Ferreira de Pantón follow the N-120a towards Monforte. The monastery is about 500 m from the village centre along the signed approach."
+    ]
   },
   {
     "name": "Monasterio de San Vicente do Pino",
@@ -458,7 +683,17 @@
     "es": "El conjunto corona el monte de San Vicente. La subida desde el casco histórico cambia la perspectiva sobre Monforte.",
     "gl": "O conxunto coroa o monte de San Vicente. A subida desde o casco histórico cambia a perspectiva sobre Monforte.",
     "en": "The monastery crowns San Vicente hill. The walk up from the old town gives a new view of Monforte.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/7941-akehsiw/imageMultimediaLarge/Monasterio_de_San_Vicente_do_Pino_2.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/7941-akehsiw/imageMultimediaLarge/Monasterio_de_San_Vicente_do_Pino_2.jpg",
+    "heritage": {
+      "es": "El edificio actual empezó a levantarse en el XVI sobre un enclave documentado desde la Edad Media. Al llegar arriba, busca las columnas dóricas de la fachada y gira para ver cómo el cerro domina la ciudad.",
+      "gl": "O edificio actual comezou a levantarse no XVI sobre un enclave documentado desde a Idade Media. Ao chegar arriba, busca as columnas dóricas da fachada e xira para ver como o outeiro domina a cidade.",
+      "en": "Work on the present building began in the 16th century on a site recorded since the Middle Ages. At the top, look for the Doric columns on the façade, then turn to see how the hill overlooks the city."
+    },
+    "approach": [
+      "Sube a pie desde el casco histórico o en coche por la rúa Real. Empieza en la plaza de Luis de Góngora y Argote.",
+      "Sube a pé desde o casco histórico ou en coche pola rúa Real. Comeza na praza de Luis de Góngora e Argote.",
+      "Walk up from the old town or drive via Rúa Real. Start on Praza de Luis de Góngora y Argote."
+    ]
   },
   {
     "name": "Ruinas del monasterio de San Paio",
@@ -477,7 +712,17 @@
     "es": "Observa desde el exterior la cabecera rectangular y la pequeña espadaña que se conserva en el lado norte de la iglesia.",
     "gl": "Observa desde fóra a cabeceira rectangular e a pequena espadana que se conserva no lado norte da igrexa.",
     "en": "From outside, look for the rectangular chancel and the little belfry that survives on the church's north side.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/7984-ayqfqkj/imageMultimediaLarge/Mosteiro_San_Paio_4_.JPG"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/7984-ayqfqkj/imageMultimediaLarge/Mosteiro_San_Paio_4_.JPG",
+    "heritage": {
+      "es": "La iglesia de finales del XII conserva su planta de cruz latina y perdió la cubierta. Desde el exterior, busca la cabecera rectangular y la pequeña espadaña del lado norte.",
+      "gl": "A igrexa de finais do XII conserva a súa planta de cruz latina e perdeu a cuberta. Desde fóra, busca a cabeceira rectangular e a pequena espadana do lado norte.",
+      "en": "The late twelfth-century church retains its Latin-cross plan and has lost its roof. From outside, look for the rectangular chancel and the small belfry on the north side."
+    },
+    "approach": [
+      "Desde Castro Caldelas toma la OU-903 y desvía por la OU-0607. En Santa Tecla sigue el cruce señalizado tras la capilla. Observa las ruinas desde el exterior.",
+      "Desde Castro Caldelas toma a OU-903 e desvía pola OU-0607. En Santa Tecla segue o cruzamento sinalizado tras a capela. Observa as ruínas desde fóra.",
+      "From Castro Caldelas take the OU-903 then turn onto the OU-0607. In Santa Tecla follow the signed turn beyond the chapel. View the ruins from outside."
+    ]
   },
   {
     "name": "Iglesia de Santa María de Pesqueiras",
@@ -496,7 +741,17 @@
     "es": "La iglesia románica conserva la historia de un antiguo monasterio femenino benedictino en la ribera del Miño.",
     "gl": "A igrexa románica conserva a historia dun antigo mosteiro feminino beneditino na ribeira do Miño.",
     "en": "The Romanesque church recalls a former Benedictine convent on the Miño slopes.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/567-anbpzck/imageMultimediaLarge/DSC_0045.JPG"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/567-anbpzck/imageMultimediaLarge/DSC_0045.JPG",
+    "heritage": {
+      "es": "El antiguo cenobio femenino benedictino conserva una iglesia románica de nave y ábside únicos. Rodea el templo por el espacio accesible para ver cómo se unen la nave y la cabecera.",
+      "gl": "O antigo cenobio feminino beneditino conserva unha igrexa románica de nave e ábsida únicos. Rodea o templo polo espazo accesible para ver como se unen a nave e a cabeceira.",
+      "en": "The former Benedictine convent retains a Romanesque church with one nave and one apse. Walk around the accessible side to see how the nave joins the east end."
+    },
+    "approach": [
+      "Desde Chantada busca las señales locales a Pesqueiras desde la avenida de Lugo. Sitúa la cabecera desde el exterior antes de consultar la visita interior.",
+      "Desde Chantada busca os sinais locais a Pesqueiras desde a avenida de Lugo. Sitúa a cabeceira desde fóra antes de consultar a visita interior.",
+      "From Chantada look for the signs to Pesqueiras from Avenida de Lugo. Locate the east end outside before arranging any interior visit."
+    ]
   },
   {
     "name": "Iglesia de San Miguel de Eiré",
@@ -515,7 +770,17 @@
     "es": "La torre sobre el crucero distingue este templo románico, heredero de un monasterio femenino del siglo XII.",
     "gl": "A torre sobre o cruceiro distingue este templo románico, herdeiro dun mosteiro feminino do século XII.",
     "en": "The tower over the crossing distinguishes this Romanesque church, which grew out of a twelfth-century convent.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/393-ajhrzac/imageMultimediaLarge/RS_San_Miguel_de_Eire_interior_.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/393-ajhrzac/imageMultimediaLarge/RS_San_Miguel_de_Eire_interior_.jpg",
+    "heritage": {
+      "es": "La iglesia es lo que queda del monasterio benedictino fundado por Escladia Ordóñez en el siglo XII. Mira la torre sobre el crucero desde un lateral para distinguirla de la nave y la cabecera.",
+      "gl": "A igrexa é o que queda do mosteiro beneditino fundado por Escladia Ordóñez no século XII. Mira a torre sobre o cruceiro desde un lateral para distinguila da nave e da cabeceira.",
+      "en": "The church survives from the Benedictine monastery founded by Escladia Ordóñez in the 12th century. View the tower over the crossing from the side to distinguish it from the nave and the east end."
+    },
+    "approach": [
+      "Desde Ferreira toma la N-120a y continúa en la rotonda por la LU-P-4102. Sigue el desvío señalizado hacia Eiré tras unos 2 km.",
+      "Desde Ferreira toma a N-120a e continúa na rotonda pola LU-P-4102. Sigue o desvío sinalizado cara a Eiré tras uns 2 km.",
+      "From Ferreira take the N-120a and continue at the roundabout onto the LU-P-4102. Follow the signed turn for Eiré after about 2 km."
+    ]
   },
   {
     "name": "Iglesia de Santo Estevo de Atán",
@@ -534,7 +799,17 @@
     "es": "En la margen izquierda del Miño, Atán conserva un templo de comienzos del siglo XIII ligado a un enclave monástico anterior.",
     "gl": "Na beira esquerda do Miño, Atán conserva un templo de comezos do século XIII ligado a un enclave monástico anterior.",
     "en": "On the left bank of the Miño, Atán preserves an early thirteenth-century church linked to an older monastic site.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/573-afomftt/imageMultimediaLarge/RS_Monasterio_de_Atan_puerta_principal_.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/573-afomftt/imageMultimediaLarge/RS_Monasterio_de_Atan_puerta_principal_.jpg",
+    "heritage": {
+      "es": "El templo del XIII se asentó sobre un lugar de ocupación religiosa anterior. Observa las piezas prerrománicas reaprovechadas en los muros para reconocer las distintas épocas del edificio.",
+      "gl": "O templo do XIII asentouse sobre un lugar de ocupación relixiosa anterior. Observa as pezas prerrománicas reaproveitadas nos muros para recoñecer as distintas épocas do edificio.",
+      "en": "The 13th-century church stands on an earlier religious site. Look for reused pre-Romanesque stonework in the walls to see the different phases of the building."
+    },
+    "approach": [
+      "Desde Pantón toma la N-120 hacia Ourense y sal en Guítara. Continúa por la N-120a hasta el desvío señalizado hacia Atán.",
+      "Desde Pantón toma a N-120 cara a Ourense e sae en Guítara. Continúa pola N-120a ata o desvío sinalizado cara a Atán.",
+      "From Pantón take the N-120 towards Ourense and exit at Guítara. Continue on the N-120a to the signed turn for Atán."
+    ]
   },
   {
     "name": "Iglesia de San Fiz de Cangas",
@@ -553,7 +828,17 @@
     "es": "La variedad de volúmenes exteriores refleja las reformas del templo. En el interior se conservan retablos de los siglos XVIII y XIX.",
     "gl": "A variedade de volumes exteriores reflicte as reformas do templo. No interior consérvanse retablos dos séculos XVIII e XIX.",
     "en": "The changing shapes outside reflect successive alterations. Inside are eighteenth- and nineteenth-century altarpieces.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/380-axpgfun/imageMultimediaLarge/RS_San_Fiz_de_Cangas_pinturas_.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/380-axpgfun/imageMultimediaLarge/RS_San_Fiz_de_Cangas_pinturas_.jpg",
+    "heritage": {
+      "es": "Las reformas cambiaron la silueta del templo. Recorre el exterior antes de entrar y, si abre, busca la escena mural del martirio de san Sebastián y los retablos de los siglos XVIII y XIX.",
+      "gl": "As reformas cambiaron a silueta do templo. Percorre o exterior antes de entrar e, se abre, busca a escena mural do martirio de san Sebastián e os retablos dos séculos XVIII e XIX.",
+      "en": "Alterations changed the outline of the church. Walk around the outside first. If it is open, look for the wall painting of Saint Sebastian's martyrdom and the eighteenth- and nineteenth-century altarpieces."
+    },
+    "approach": [
+      "Desde Ferreira toma la N-120a y enlaza con la LU-P-4103. Tras unos 3 km toma el desvío a la derecha hacia San Fiz.",
+      "Desde Ferreira toma a N-120a e enlaza coa LU-P-4103. Tras uns 3 km toma o desvío á dereita cara a San Fiz.",
+      "From Ferreira take the N-120a and join the LU-P-4103. After about 3 km take the right turn for San Fiz."
+    ]
   },
   {
     "name": "Iglesia de San Vicente de Pombeiro",
@@ -572,7 +857,17 @@
     "es": "Esta iglesia guarda la memoria del antiguo monasterio de Pombeiro en la ladera del Sil.",
     "gl": "Esta igrexa garda a memoria do antigo mosteiro de Pombeiro na ladeira do Sil.",
     "en": "The church preserves the memory of Pombeiro's former monastery on the Sil slope.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/7807-anynoag/imageMultimediaLarge/San_Vicente_de_Pombeiro_3_.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/7807-anynoag/imageMultimediaLarge/San_Vicente_de_Pombeiro_3_.jpg",
+    "heritage": {
+      "es": "El antiguo monasterio pasó a depender de Santo Estevo en 1526. Desde el entorno de la iglesia mira hacia la ladera opuesta para situar los dos enclaves a cada lado del Sil.",
+      "gl": "O antigo mosteiro pasou a depender de Santo Estevo en 1526. Desde a contorna da igrexa mira cara á outra ladeira para situar os dous enclaves a cada lado do Sil.",
+      "en": "The former monastery came under Santo Estevo in 1526. From around the church look across the slope to place the two sites on opposite sides of the Sil."
+    },
+    "approach": [
+      "Desde Os Peares toma la N-120a y cruza el puente de piedra. Sigue el desvío señalizado hacia Pombeiro y continúa unos 3 km hasta la iglesia.",
+      "Desde Os Peares toma a N-120a e cruza a ponte de pedra. Sigue o desvío sinalizado cara a Pombeiro e continúa uns 3 km ata a igrexa.",
+      "From Os Peares take the N-120a over the stone bridge. Follow the signed turn for Pombeiro and continue about 3 km to the church."
+    ]
   },
   {
     "name": "Embarcadero de la Diputación de Lugo - Ponte do Sil",
@@ -591,7 +886,17 @@
     "es": "En el acceso lucense de Ponte do Sil salen los barcos de la Diputación de Lugo. Comprueba el muelle indicado en el billete.",
     "gl": "No acceso lucense da Ponte do Sil saen os barcos da Deputación de Lugo. Comproba o peirao indicado no billete.",
     "en": "Lugo's provincial boat trips depart from the Lugo side of Ponte do Sil. Match the pier to the name on your ticket.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/8457-ajjtzvf/imageMultimediaLarge/Embarcadero_Ponte_do_Sil-Monforte-0239.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/8457-ajjtzvf/imageMultimediaLarge/Embarcadero_Ponte_do_Sil-Monforte-0239.jpg",
+    "heritage": {
+      "es": "En Ponte do Sil hay distintos puntos de embarque. El de la Diputación está del lado de Lugo. Al esperar el barco, busca un encuadre que incluya el río y las terrazas de la ladera sin invadir la cola.",
+      "gl": "Na Ponte do Sil hai distintos puntos de embarque. O da Deputación está do lado de Lugo. Ao agardar polo barco, busca un encadre que inclúa o río e os socalcos da ladeira sen invadir a cola.",
+      "en": "Ponte do Sil has several boarding points. The provincial landing is on the Lugo side. While waiting, frame the river and the hillside terraces without getting in the way of the queue."
+    },
+    "approach": [
+      "Desde Monforte sigue la LU-903 hacia Castro Caldelas durante unos 18 km. Identifica el muelle de la Diputación en el billete y consulta los aparcamientos antes de salir.",
+      "Desde Monforte segue a LU-903 cara a Castro Caldelas durante uns 18 km. Identifica o peirao da Deputación no billete e consulta os aparcadoiros antes de saír.",
+      "From Monforte follow the LU-903 towards Castro Caldelas for about 18 km. Match the provincial landing to the name on your ticket and check parking before departure."
+    ]
   },
   {
     "name": "Mirador de Pena do Pobre",
@@ -610,7 +915,17 @@
     "es": "El camino desde el cementerio de Alberguería lleva a un punto elevado al que se accede a pie.",
     "gl": "O camiño desde o cemiterio da Alberguería leva a un punto elevado ao que se accede a pé.",
     "en": "The path from Alberguería cemetery leads to a high viewpoint reached on foot.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/7893-aqzwolc/imageMultimediaLarge/Mirador_Pena_do_Pobre-0050.jpg"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/7893-aqzwolc/imageMultimediaLarge/Mirador_Pena_do_Pobre-0050.jpg",
+    "heritage": {
+      "es": "La senda desde Alberguería enlaza Pé do Home y Pena do Pobre. Detente en ambos para comparar la orientación de las vistas y usa las rocas del camino como primer plano desde el sendero.",
+      "gl": "A senda desde A Alberguería enlaza Pé do Home e Pena do Pobre. Para nos dous para comparar a orientación das vistas e usa as rochas do camiño como primeiro plano desde o carreiro.",
+      "en": "The Alberguería trail links Pé do Home and Pena do Pobre. Stop at both to compare the angles and use rocks beside the trail for foreground detail."
+    },
+    "approach": [
+      "Desde Luíntra sigue la OU-0508 hasta Alberguería. Desde el cementerio sigue el sendero unos 1,6 km, pasando primero por Pé do Home.",
+      "Desde Luíntra segue a OU-0508 ata A Alberguería. Desde o cemiterio segue o carreiro uns 1,6 km, pasando primeiro por Pé do Home.",
+      "From Luíntra follow the OU-0508 to Alberguería. Take the trail from the cemetery for about 1.6 km, passing Pé do Home first."
+    ]
   },
   {
     "name": "Playa fluvial de A Cova",
@@ -629,7 +944,17 @@
     "es": "En Rego da Lama, la orilla del Miño abre una playa fluvial donde se puede combinar un paseo con actividades náuticas de temporada.",
     "gl": "En Rego da Lama, a beira do Miño abre unha praia fluvial onde se pode combinar un paseo con actividades náuticas de tempada.",
     "en": "At Rego da Lama, a Miño river beach pairs a waterside walk with seasonal boating activities.",
-    "image": "https://turismo.ribeirasacra.org/cgmlImg/13402-aplixsr/imageMultimediaLarge/Praia_da_Cova_4_.JPG"
+    "image": "https://turismo.ribeirasacra.org/cgmlImg/13402-aplixsr/imageMultimediaLarge/Praia_da_Cova_4_.JPG",
+    "heritage": {
+      "es": "La playa de Rego da Lama permite bajar al nivel del Miño después de verlo desde los miradores. Para la foto sigue la línea de la orilla y deja espacio a la ladera de enfrente. En temporada se ofrecen actividades náuticas.",
+      "gl": "A praia de Rego da Lama permite baixar ao nivel do Miño despois de velo desde os miradoiros. Para a foto segue a liña da beira e deixa espazo á ladeira de enfronte. En tempada ofrécense actividades náuticas.",
+      "en": "The beach at Rego da Lama brings you down to the Miño after looking at it from above. Follow the shoreline in the frame and leave space for the opposite slope. Water activities run in season."
+    },
+    "approach": [
+      "Desde Escairón toma la LU-P-4102. Tras unos 3 km gira a la derecha hacia la playa y sigue los carteles unos 5 km hasta la ribera.",
+      "Desde Escairón toma a LU-P-4102. Tras uns 3 km xira á dereita cara á praia e segue os carteis uns 5 km ata a ribeira.",
+      "From Escairón take the LU-P-4102. After about 3 km turn right for the beach and follow signs roughly 5 km down to the riverbank."
+    ]
   },
   {
     "name": "Monasterio de Santa Cristina de Ribas de Sil",
