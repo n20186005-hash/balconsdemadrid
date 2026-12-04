@@ -66,3 +66,6 @@ out/
 tmp/
 temp/
 *.tmp
+
+/.open-next/
+/.wrangler/
