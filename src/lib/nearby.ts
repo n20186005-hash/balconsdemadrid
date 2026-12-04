@@ -45,7 +45,7 @@ const advice = {
 
 function placeName(place: Place, locale: TopicLocale) {
   if (locale === 'es') return place.name;
-  return place.name
+  const localizedName = place.name
     .replace(/^Mirador\b/, locale === 'gl' ? 'Miradoiro' : 'Viewpoint')
     .replace(/^Monasterio\b/, locale === 'gl' ? 'Mosteiro' : 'Monastery')
     .replace(/^Iglesia\b/, locale === 'gl' ? 'Igrexa' : 'Church')
@@ -58,7 +58,12 @@ function placeName(place: Place, locale: TopicLocale) {
     .replace(/^Castillo/, locale === 'gl' ? 'Castelo' : 'Castle')
     .replace(/^Castaño Milenario/, locale === 'gl' ? 'Castiñeiro Milenario' : 'Ancient Chestnut')
     .replace(/^Museo del Ferrocarril de Galicia$/, locale === 'gl' ? 'Museo do Ferrocarril de Galicia' : 'Galicia Railway Museum')
-    .replace(/^(Viewpoint|Monastery|Church|Boat landing|Waterfall|River beach|Castle|Necropolis|Ancient Chestnut|Monastery ruins) de /, '$1 of ');
+    .replace(/^Embarcadoiro dos Chancís$/, locale === 'en' ? 'Os Chancís boat landing' : 'Embarcadoiro dos Chancís')
+    .replace(/^Boat landing de la Diputación de Lugo - Ponte do Sil$/, 'Ponte do Sil landing · Lugo Provincial Council');
+  if (locale === 'gl') {
+    return localizedName.replace('de la Columna', 'da Columna').replace(/ de A /g, ' da ').replace(/ de O /g, ' do ').replace(/ de As /g, ' das ');
+  }
+  return localizedName.replace(/^(Viewpoint|Monastery|Church|Boat landing|Waterfall|River beach|Castle|Necropolis|Ancient Chestnut|Monastery ruins) de /, '$1 of ');
 }
 
 const visitDetails: Record<string, Record<TopicLocale, string>> = {
