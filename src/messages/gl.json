@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Balcóns de Madrid: como chegar e que ver preto | Parada de Sil",
-    "description": "Visita os Balcóns de Madrid en Parada de Sil, Ourense. Consulta como chegar, onde aparcar e que ver e comer preto nesta guía independente."
+    "title": "Balcóns de Madrid en Galicia | Aparcamento e paseo en Parada de Sil",
+    "description": "Miradoiro de Os Torgás en Parada de Sil, Ourense. Como chegar, onde aparcar e que camiño seguir a pé dende a vila (1 km) ou o aparcamento (200 m)."
   },
   "entity": {
     "fullName": "Balcóns de Madrid",
@@ -18,7 +18,7 @@
     "domain": "balconsdemadrid.com",
     "mapsShareUrl": "https://maps.app.goo.gl/TzkkyRH23uWsMYzd9",
     "mapsEmbedSrc": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5241.171663121448!2d-7.5650626999999995!3d42.39110600000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd300ed9b416e25d%3A0x89ada0b21c834074!2sBalc%C3%B3ns%20de%20Madrid!5e1!3m2!1sen!2s!4v1787917640092!5m2!1sen!2s",
-    "govtTourismUrl": "https://www.turismo.gal/"
+    "govtTourismUrl": "https://turismo.ribeirasacra.org/balcons-de-madrid"
   },
   "header": {
     "home": "Inicio",
@@ -29,7 +29,7 @@
   },
   "hero": {
     "title": "Miradoiro dos Balcóns de Madrid (Os Torgás)",
-    "subtitle": "Guía de visita independente · Parada de Sil, Ribeira Sacra, Ourense",
+    "subtitle": "Parada de Sil · Ourense, Galicia · Canón do Sil · Guía independente",
     "rating": "4,6",
     "reviewCount": "6.770 opinións",
     "type": "Miradoiro",
@@ -38,16 +38,16 @@
   },
   "intro": {
     "title": "Sobre os Balcóns de Madrid",
-    "description": "Dámosche a benvida aos **Balcóns de Madrid**, un miradoiro panorámico sobre o canón do río Sil en **Parada de Sil**, **Ourense**, **Galicia**. É un dos miradoiros máis fotografados da **Ribeira Sacra** e unha parada favorita de quen percorre o interior do sur de Galicia.",
-    "descriptionPlain": "Benvido aos Balcóns de Madrid, un miradoiro panorámico sobre o canón do río Sil en Parada de Sil, Ourense, Galicia. É un dos miradoiros máis fotografados da Ribeira Sacra.",
-    "extendedDescription": "Os Balcóns de Madrid (coñecidos tamén en galego como **Os Torgás**) son un miradoiro público e gratuíto situado nun promontorio de granito sobre o Sil. Desde as varandas contémplase unha cerrada revolta do río e as viñas en socalco que definen o paisaxe vitivinícola da Ribeira Sacra. O curto paseo desde o aparcamento convérteo nunha parada doada para a maioría dos visitantes.",
+    "description": "Os Balcóns de Madrid están na Ribeira Sacra galega, en **Parada de Sil** (Ourense). Dende aquí vese o canón do Sil. O nome lembra a quen marchaba cara a Madrid, non a situación do miradoiro.",
+    "descriptionPlain": "Os Balcóns de Madrid están na Ribeira Sacra galega, en Parada de Sil (Ourense). Dende aquí vese o canón do Sil. O nome lembra a quen marchaba cara a Madrid, non a situación do miradoiro.",
+    "extendedDescription": "Busca Balcóns de Madrid ou Os Torgás en Parada de Sil. Dende a vila camíñase arredor de 1 km en total ata o miradoiro. Se vas en coche, os últimos 200 m fanse a pé por terra.",
     "etymologyTitle": "Por que un miradoiro galego se chama «Madrid»?",
-    "etymologyDescription": "Segundo a oficina de turismo da **Ribeira Sacra**, o nome non fai referencia directa á capital de España. A tradición local conta que desde este promontorio as mulleres de Parada de Sil vían marchar cara a **Madrid** aos seus maridos e fillos para gañar a vida —moitos deles como vendedores ambulantes de **barquillos** (barquillos de folla). O miradoiro converteuse nos «balcóns de Madrid» porque era o lugar desde o que o pobo miraba partir a súa xente cara à capital. A forma galega **Balcóns** (con til grave no «ó» e en plural) é a correcta localmente; en castelán aparece como **Balcones de Madrid**.",
+    "etymologyDescription": "Segundo a oficina de turismo da Ribeira Sacra, o nome nace das mulleres de Parada de Sil que vían marchar cara a Madrid aos seus maridos e fillos, moitos como vendedores ambulantes de barquillos. O miradoiro converteuse nos balcóns de Madrid. A forma galega Balcóns é a correcta; en castelán aparece como Balcones de Madrid.",
     "etymologyDescriptionPlain": "Segundo a oficina de turismo da Ribeira Sacra, o nome nace das mulleres de Parada de Sil que vían marchar cara a Madrid aos seus maridos e fillos, moitos como vendedores ambulantes de barquillos. O miradoiro converteuse nos balcóns de Madrid. A forma galega Balcóns é a correcta; en castelán aparece como Balcones de Madrid.",
     "breadcrumb": "Balcóns de Madrid → Parada de Sil → Ourense → Galicia",
     "nearbyTitle": "Lugares de interese preto dos Balcóns de Madrid",
-    "nearbyDescription": "Ao visitar os **Balcóns de Madrid**, pódense explorar facilmente outros hitos da Ribeira Sacra, como o **canón do río Sil** e as viñas en socalco da **Ribeira Sacra**.",
-    "nearbyDescriptionPlain": "Ao visitar os Balcóns de Madrid, pódense explorar outros hitos da Ribeira Sacra, como o canón do río Sil e as viñas en socalco da Ribeira Sacra.",
+    "nearbyDescription": "Para ver dúas voltas do Sil, comeza nos Balcóns de Madrid e volve á vila en coche. Dende Parada de Sil colle a OU-0508 cara a Luíntra. Cabezoás queda a uns 4 km da vila, xusto despois dunha curva.",
+    "nearbyDescriptionPlain": "Para ver dúas voltas do Sil, comeza nos Balcóns de Madrid e volve á vila en coche. Dende Parada de Sil colle a OU-0508 cara a Luíntra. Cabezoás queda a uns 4 km da vila, xusto despois dunha curva.",
     "visitGuide": {
       "title": "Consellos de visita",
       "items": [
@@ -135,41 +135,40 @@
     "park": "Visita ao miradoiro",
     "parkPrice": "Entrada gratuíta · Espazo público",
     "parking": "Aparcamiento",
-    "parkingPrice": "Pequena zona de aparcamento sen asfaltar preto (gratuíta, prazas limitadas)",
+    "parkingPrice": "Comproba os sinais de acceso e as tarifas ao chegar.",
     "guided": "Visitas guiadas",
     "guidedPrice": "Autoguiado · Hai visitas organizadas na zona"
   },
   "transport": {
     "title": "Como chegar",
     "fromCenter": "Desde Ourense (capital)",
-    "fromCenterDesc": "En coche por OU-201 / OU-204: aproximadamente 72 km (1 h 15 min). O último tramo (OU-204) ten curvas pechadas e pendentes; recoméndase precaución con vehículos grandes.",
+    "fromCenterDesc": "Busca Os Torgás ou Balcóns de Madrid e comproba que figure Parada de Sil, Ourense, Galicia. Consulta co Concello se hai espazo para virar e estacionar antes de entrar cun autobús ou unha autocaravana.",
     "fromStation": "Desde o pobo de Parada de Sil",
-    "fromStationDesc": "O miradoiro está a uns 1 km do pobo de Parada de Sil. En coche, segue a sinalización desde o concello: o traxecto ata a zona de aparcamento habilitada dura uns 4 minutos, e desde alí hai un paseo chan de uns 200 m por unha pista de terra ata os balcóns. A pé desde a praza do pobo, conta uns 15–20 minutos.",
+    "fromStationDesc": "Dende a casa do concello colle a estrada do Castro e enlaza coa OU-0605 cara á Teixeira. A uns 160 m xira á esquerda seguindo o sinal do miradoiro.",
     "fromAirport": "Desde o aeroporto máis cercano",
     "fromAirportDesc": "Aeroporto de Vigo-Peinador (VGO): ~120 km (1 h 40 min). Aeroporto de Santiago de Compostela (SCQ): ~145 km (2 h). Recoméndase coche de aluguer.",
     "publicTransport": "Transporte público local",
-    "publicTransportDesc": "Non hai transporte público regular ata o miradoiro. A Mancomunidade da Ribeira Sacra Interior ofrece un servizo de transporte baixo demanda (reserva con polo menos 48 h de antelación); consulta a dispoñibilidade no Concello de Parada de Sil.",
+    "publicTransportDesc": "Se dependes do transporte público, confirma a ida e a volta á vila para a túa data antes de saír. Acorda a recollida nun punto accesible para o vehículo.",
     "walking": "Acceso a pé",
-    "walkingDesc": "Desde a zona de aparcamento habilitada, unha curta pista de terra de uns 200 m leva aos balcóns. Desde a praza do pobo de Parada de Sil son aproximadamente 1 km (uns 15–20 minutos, suave).",
+    "walkingDesc": "A camiñada dende Parada de Sil rolda 1 km por sentido, incluído o treito final de terra.",
     "driving": "Acceso en vehículo",
-    "drivingDesc": "O coche particular é a opción máis práctica. O último quilómetro é unha pista sen asfaltar dun carril con lugares de adiantamento. Os vehículos grandes (autobuses) deben consultar o acceso co Concello en tempada alta."
+    "drivingDesc": "O punto do mapa marca o miradoiro. Sigue os sinais de aparcamento e remata a pé."
   },
   "route": {
     "title": "Como percorrer os Balcóns de Madrid",
-    "intro": "O miradoiro visítase cun paseo curto e chan desde o aparcamento. Para rutas de sendeirismo máis longas, a zona forma parte da rede de camiños sinalizados da Ribeira Sacra (por exemplo a PR-G 98, Canón do Sil – Santa Cristina).",
+    "intro": "A camiñada dende Parada de Sil rolda 1 km por sentido, incluído o treito final de terra.",
     "levels": [
       {
         "id": "light",
         "levelName": "Paseo ao miradoiro (desde o aparcamento)",
-        "duration": "Duración: 5–10 min · 0,2 km",
-        "elevation": "Desnivel: ≈ 10 m",
-        "audience": "Apto para: case todos os visitantes, familias e visitas rápidas",
-        "highlights": "Contido: aparcamento habilitado → pista de terra chan → Balcón Principal e Balcón Secundario sobre a revolta do Sil. Sen tramos técnicos.",
+        "duration": "Uns 400 m ida e volta",
+        "elevation": "Carreiro de terra",
+        "audience": "Coa choiva, comproba o firme antes de seguir. Se precisas un itinerario sen chanzos, consulta a pendente e o estado do carreiro con Turismo de Parada de Sil antes de saír.",
+        "highlights": "Deixa o coche na zona habilitada de Os Torgás. O carreiro de terra leva aos miradoiros nuns 200 m. Conta cuns 400 m entre ida e volta, sen incluír o paseo a carón das varandas.",
         "steps": [
           "Saída do aparcamento habilitado",
-          "Paseo chan de uns 200 m por pista de terra ata o Balcón Principal",
+          "Segue o carreiro uns 200 m",
           "Observación e fotografía do canón do Sil",
-          "Tramo curto ata o Balcón Secundario (viñas en socalco)",
           "Regreso polo mesmo camiño ao aparcamento"
         ]
       },
@@ -275,11 +274,11 @@
       },
       {
         "id": "parking",
-        "name": "Aparcamiento",
+        "name": "Aparcamento",
         "icon": "parking",
-        "level": "No miradoiro",
-        "summary": "Unha pequena zona de aparcamento sen asfaltar con prazas limitadas, gratuíta. En fins de semana soleados de xullo, agosto e Semana Santa adoita encherse antes do mediodía; pode habilitarse unha área de espera cercana. Aparca só na zona habilitada, non nos arcenes da pista de acceso.",
-        "distance": "Distancia: 0 km (no propio miradoiro)"
+        "level": "Os Torgás",
+        "summary": "Se non hai sitio, deixa libre a vía de acceso. Volve á vila e busca onde estacionar legalmente para facer o paseo completo.",
+        "distance": "A uns 200 m do miradoiro"
       },
       {
         "id": "food",
@@ -309,9 +308,9 @@
         "id": "accessibility",
         "name": "Accesibilidade e mobilidade reducida",
         "icon": "access",
-        "level": "Accesibilidade: parcial",
-        "summary": "Estrada asfaltada ata o aparcamento. Do aparcamento ao Balcón Principal: tramo de ~180 m con pendente moderada — accesible con cadeira de rodas acompañada, non autónoma. Balcón Secundario: non accesible (escalóns e camiño de terra). Sen aseos adaptados permanentes. Canes de asistencia admitidos sen restrición.",
-        "distance": "Consulta melloras anuais na web do Concello de Parada de Sil"
+        "level": "Antes de saír",
+        "summary": "Coa choiva, comproba o firme antes de seguir. Se precisas un itinerario sen chanzos, consulta a pendente e o estado do carreiro con Turismo de Parada de Sil antes de saír.",
+        "distance": "Turismo de Parada de Sil · +34 689 863 713"
       },
       {
         "id": "pets",
@@ -393,35 +392,43 @@
     "title": "Ubicación e como visitar os Balcóns de Madrid",
     "subtitle": "32740 Parada de Sil, Provincia de Ourense, España",
     "openMaps": "Ver en Google Maps",
-    "officialTourismText": "Para novidades oficiais e información turística rexional, visita o",
-    "officialTourismLink": "Turismo Galicia / Spain.info"
+    "officialTourismText": "Indicacións do Consorcio de Turismo",
+    "officialTourismLink": "Turismo Ribeira Sacra · Os Torgás"
   },
   "faq": {
     "title": "Preguntas frecuentes",
     "items": [
       {
-        "question": "Onde están os Balcóns de Madrid?",
-        "answer": "Os Balcóns de Madrid están en Parada de Sil, Ourense, Galicia, España — a uns 1 km do pobo, sobre o canón do río Sil na Ribeira Sacra."
-      },
-      {
-        "question": "Os Balcóns de Madrid son gratuítos?",
-        "answer": "Si. Os Balcóns de Madrid son un miradoiro público e gratuíto, aberto todo o ano."
-      },
-      {
-        "question": "Como se chega aos Balcóns de Madrid?",
-        "answer": "Desde o pobo de Parada de Sil, segue a sinalización desde o concello: uns 4 minutos en coche ata a zona de aparcamento habilitada e logo un paseo chan de uns 200 m por unha pista de terra ata os balcóns. A pé desde a praza do pobo son aproximadamente 1 km (15–20 minutos)."
-      },
-      {
-        "question": "Escribese Balcones, Balcóns ou Balcón de Madrid?",
-        "answer": "Todos se refiren ao mesmo miradoiro. A forma galega é **Balcóns de Madrid** (til grave no «ó», plural); en castelán aparece como **Balcones de Madrid**. Tamén se coñece localmente como **Os Torgás** e como o **Miradoiro dos Balcones de Madrid**."
+        "question": "Está na cidade de Madrid?",
+        "answer": "Os Balcóns de Madrid están na Ribeira Sacra galega, en Parada de Sil (Ourense). Dende aquí vese o canón do Sil. O nome lembra a quen marchaba cara a Madrid, non a situación do miradoiro."
       },
       {
         "question": "Por que se chama Balcóns de Madrid se está en Galicia?",
-        "answer": "Segundo a oficina de turismo da Ribeira Sacra, as mulleres de Parada de Sil vían desde aquí marchar cara a Madrid aos seus maridos e fillos —moitos traballando como vendedores ambulantes de barquillos. O miradoiro converteuse nos «balcóns de Madrid». O galego **Balcóns** e o castelán **Balcones** son o mesmo lugar."
+        "answer": "Segundo a oficina de turismo da Ribeira Sacra, as mulleres de Parada de Sil vían desde aquí marchar cara a Madrid aos seus maridos e fillos —moitos traballando como vendedores ambulantes de barquillos. O miradoiro converteuse nos «balcóns de Madrid». O galego Balcóns e o castelán Balcones son o mesmo lugar."
       },
       {
-        "question": "Que servizos hai no miradoiro?",
-        "answer": "Non hai aseos permanentes nin fontes públicas no miradoiro. Preto hai unha pequena zona de aparcamento gratuíta. En tempada alta o Concello pode instalar un módulo químico portátil. Leva auga e usa os servizos de Parada de Sil (uns 1 km)."
+        "question": "Que nome busco no mapa?",
+        "answer": "Busca Os Torgás ou Balcóns de Madrid e comproba que figure Parada de Sil, Ourense, Galicia."
+      },
+      {
+        "question": "Onde xiro despois da casa do concello?",
+        "answer": "Dende a casa do concello colle a estrada do Castro e enlaza coa OU-0605 cara á Teixeira. A uns 160 m xira á esquerda seguindo o sinal do miradoiro."
+      },
+      {
+        "question": "Canto se camiña dende a vila?",
+        "answer": "A camiñada dende Parada de Sil rolda 1 km por sentido, incluído o treito final de terra."
+      },
+      {
+        "question": "Son 200 m en total?",
+        "answer": "Deixa o coche na zona habilitada de Os Torgás. O carreiro de terra leva aos miradoiros nuns 200 m. Conta cuns 400 m entre ida e volta, sen incluír o paseo a carón das varandas."
+      },
+      {
+        "question": "Que fago se está cheo?",
+        "answer": "Se non hai sitio, deixa libre a vía de acceso. Volve á vila e busca onde estacionar legalmente para facer o paseo completo."
+      },
+      {
+        "question": "En que orde fago as paradas?",
+        "answer": "Para ver dúas voltas do Sil, comeza nos Balcóns de Madrid e volve á vila en coche. Dende Parada de Sil colle a OU-0508 cara a Luíntra. Cabezoás queda a uns 4 km da vila, xusto despois dunha curva."
       }
     ]
   },

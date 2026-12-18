@@ -375,121 +375,172 @@ export const TOPICS_H: TopicEntry[] = [
     slug: 'rutas/miradores-en-coche',
     group: 'rutas',
     es: {
-      title: 'Miradores en coche por la Ribeira Sacra',
-      h1: 'Miradores en coche',
-      description:
-        'Ruta de miradores en coche cerca de Parada de Sil: Balcones de Madrid, Cabezoás, Castro y Vilouxe. Acceso y consejos.',
-      intro:
-        'Los **miradores en coche** son la forma más cómoda de ver varios balcones sobre el cañón del Sil en poco tiempo, saliendo de Parada de Sil.',
-      sections: [
+      "title": "Miradores en coche desde Parada de Sil | Os Torgás y Cabezoás",
+      "h1": "Miradores en coche desde Parada de Sil · Os Torgás y Cabezoás",
+      "description": "Para ver dos curvas del Sil, empieza en los Balcones de Madrid y vuelve al pueblo en coche Desde el pueblo, por la OU-0508 hacia Luíntra.",
+      "intro": "Para ver dos curvas del Sil, empieza en los Balcones de Madrid y vuelve al pueblo en coche. Desde Parada de Sil toma la OU-0508 hacia Luíntra. Cabezoás está a unos 4 km del pueblo, justo después de una curva.",
+      "sections": [
         {
-          id: 'ruta',
-          title: 'La ruta',
-          body: 'Desde Parada de Sil visita los Balcones de Madrid (200 m a pie del aparcamiento), Cabezoás, Castro y Vilouxe. En coche se combinan varios en media jornada.',
+          "id": "os-torgas",
+          "title": "La primera parada en Os Torgás",
+          "body": "Deja el coche en la zona habilitada de Os Torgás. El sendero de tierra lleva a los miradores en unos 200 m. Calcula unos 400 m entre ida y vuelta, sin contar lo que recorras junto a las barandillas."
         },
         {
-          id: 'consejos',
-          title: 'Consejos',
-          body: 'Confirma el acceso concreto de cada mirador en la fuente oficial de turismo, porque las pistas y el estado cambian. Lleva agua y no dejes basura.',
+          "id": "cabezoas",
+          "title": "Rumbo a Cabezoás",
+          "body": "Busca la señal junto a la carretera después de una curva. Reduce la velocidad con antelación y aparca antes de acercarte a la pasarela."
         },
+        {
+          "id": "pasarela",
+          "title": "La vista desde la pasarela",
+          "body": "En Cabezoás la pasarela de madera conduce a una plataforma frente al meandro de Coto das Boedas. Si prefieres evitar el voladizo, decide al llegar a la pasarela hasta dónde acercarte."
+        }
       ],
-      faq: [
+      "faq": [
         {
-          question: '¿Cuántos miradores en un día?',
-          answer:
-            'Los cuatro cercanos a Parada de Sil (Balcones, Cabezoás, Castro, Vilouxe) caben en media jornada en coche.',
+          "question": "¿En qué orden hago las paradas?",
+          "answer": "Para ver dos curvas del Sil, empieza en los Balcones de Madrid y vuelve al pueblo en coche. Desde Parada de Sil toma la OU-0508 hacia Luíntra. Cabezoás está a unos 4 km del pueblo, justo después de una curva."
         },
         {
-          question: '¿Se paga aparcamiento?',
-          answer:
-            'El aparcamiento de los Balcones de Madrid es una zona habilitada sin barrera conocida; no damos tarifa. Confírmalo en la fuente oficial.',
+          "question": "¿Dónde se camina por tierra?",
+          "answer": "Deja el coche en la zona habilitada de Os Torgás. El sendero de tierra lleva a los miradores en unos 200 m. Calcula unos 400 m entre ida y vuelta, sin contar lo que recorras junto a las barandillas."
         },
         {
-          question: '¿Cuál es el mejor?',
-          answer:
-            'Depende de la panorámica y la hora; compáralos en la guía de miradores (Balcones, Cabezoás, Castro, Vilouxe).',
+          "question": "¿Desde dónde se cuentan los 4 km?",
+          "answer": "Desde el pueblo, por la OU-0508 hacia Luíntra. Si sales del aparcamiento de Os Torgás, añade la vuelta a Parada de Sil."
         },
+        {
+          "question": "¿Cómo reconozco la llegada a Cabezoás?",
+          "answer": "Busca la señal junto a la carretera después de una curva. Reduce la velocidad con antelación y aparca antes de acercarte a la pasarela."
+        },
+        {
+          "question": "¿Qué se ve desde la plataforma?",
+          "answer": "En Cabezoás la pasarela de madera conduce a una plataforma frente al meandro de Coto das Boedas. Si prefieres evitar el voladizo, decide al llegar a la pasarela hasta dónde acercarte."
+        },
+        {
+          "question": "¿Qué hago si hay niebla en la carretera?",
+          "answer": "Con poca visibilidad, aplaza la segunda parada. Evita detenerte en la curva para buscar la entrada o hacer fotos."
+        }
       ],
-      related: ['miradores/comparativa', 'aparcamiento', 'parada-de-sil'],
-      updated: 'octubre de 2026',
+      "related": [
+        "cerca/cabezoas",
+        "aparcamiento",
+        "miradores/comparativa",
+        "como-llegar"
+      ],
+      "updated": "diciembre de 2026"
     },
     gl: {
-      title: 'Miradoiros en coche pola Ribeira Sacra',
-      h1: 'Miradoiros en coche',
-      description:
-        'Ruta de miradoiros en coche preto de Parada de Sil: Balcones de Madrid, Cabezoás, Castro e Vilouxe. Acceso e consellos.',
-      intro:
-        'Os **miradoiros en coche** son a forma máis cómoda de ver varios balcóns sobre o canón do Sil en pouco tempo, saíndo de Parada de Sil.',
-      sections: [
+      "title": "Miradoiros en coche dende Parada de Sil | Os Torgás e Cabezoás",
+      "h1": "Miradoiros en coche dende Parada de Sil · Os Torgás e Cabezoás",
+      "description": "Para ver dúas voltas do Sil, comeza nos Balcóns de Madrid e volve á vila en coche Dende a vila, pola OU-0508 cara a Luíntra.",
+      "intro": "Para ver dúas voltas do Sil, comeza nos Balcóns de Madrid e volve á vila en coche. Dende Parada de Sil colle a OU-0508 cara a Luíntra. Cabezoás queda a uns 4 km da vila, xusto despois dunha curva.",
+      "sections": [
         {
-          id: 'ruta',
-          title: 'A ruta',
-          body: 'Desde Parada de Sil visita os Balcones de Madrid (200 m a pé do aparcamento), Cabezoás, Castro e Vilouxe. En coche combínanse varios nunha media xornada.',
+          "id": "os-torgas",
+          "title": "A primeira parada en Os Torgás",
+          "body": "Deixa o coche na zona habilitada de Os Torgás. O carreiro de terra leva aos miradoiros nuns 200 m. Conta cuns 400 m entre ida e volta, sen incluír o paseo a carón das varandas."
         },
         {
-          id: 'consellos',
-          title: 'Consellos',
-          body: 'Confirma o acceso concreto de cada miradoiro na fonte oficial de turismo, porque as pistas e o estado cambian. Leva auga e non deixes lixo.',
+          "id": "cabezoas",
+          "title": "Rumbo a Cabezoás",
+          "body": "Busca o sinal a carón da estrada despois dunha curva. Reduce a velocidade con tempo e aparca antes de achegarte á pasarela."
         },
+        {
+          "id": "pasarela",
+          "title": "A vista dende a pasarela",
+          "body": "En Cabezoás a pasarela de madeira leva a unha plataforma fronte ao meandro do Coto das Boedas. Se che impresiona a altura, decide ao chegar á pasarela ata onde achegarte."
+        }
       ],
-      faq: [
+      "faq": [
         {
-          question: 'Cantos miradoiros nun día?',
-          answer:
-            'Os catro cercanos a Parada de Sil (Balcones, Cabezoás, Castro, Vilouxe) caben nunha media xornada en coche.',
+          "question": "En que orde fago as paradas?",
+          "answer": "Para ver dúas voltas do Sil, comeza nos Balcóns de Madrid e volve á vila en coche. Dende Parada de Sil colle a OU-0508 cara a Luíntra. Cabezoás queda a uns 4 km da vila, xusto despois dunha curva."
         },
         {
-          question: 'Págase aparcamento?',
-          answer:
-            'O aparcamento dos Balcones de Madrid é unha zona habilitada sen barreira coñecida; non damos tarifa. Confímao na fonte oficial.',
+          "question": "Onde se camiña por terra?",
+          "answer": "Deixa o coche na zona habilitada de Os Torgás. O carreiro de terra leva aos miradoiros nuns 200 m. Conta cuns 400 m entre ida e volta, sen incluír o paseo a carón das varandas."
         },
         {
-          question: 'Cal é o mellor?',
-          answer:
-            'Dependende da panorámica e da hora; compáraos na guía de miradoiros (Balcones, Cabezoás, Castro, Vilouxe).',
+          "question": "Dende onde se contan os 4 km?",
+          "answer": "Dende a vila, pola OU-0508 cara a Luíntra. Se saes do aparcamento de Os Torgás, engade a volta a Parada de Sil."
         },
+        {
+          "question": "Como recoñezo a chegada a Cabezoás?",
+          "answer": "Busca o sinal a carón da estrada despois dunha curva. Reduce a velocidade con tempo e aparca antes de achegarte á pasarela."
+        },
+        {
+          "question": "Que se ve dende a plataforma?",
+          "answer": "En Cabezoás a pasarela de madeira leva a unha plataforma fronte ao meandro do Coto das Boedas. Se che impresiona a altura, decide ao chegar á pasarela ata onde achegarte."
+        },
+        {
+          "question": "Que fago se hai néboa na estrada?",
+          "answer": "Con pouca visibilidade, adía a segunda parada. Evita parar na curva para buscar a entrada ou facer fotos."
+        }
       ],
-      related: ['miradores/comparativa', 'aparcamiento', 'parada-de-sil'],
-      updated: 'outubro de 2026',
+      "related": [
+        "cerca/cabezoas",
+        "aparcamiento",
+        "miradores/comparativa",
+        "como-llegar"
+      ],
+      "updated": "decembro de 2026"
     },
     en: {
-      title: 'Viewpoints by car through the Ribeira Sacra',
-      h1: 'Viewpoints by car',
-      description:
-        'A car route of viewpoints near Parada de Sil: Balcones de Madrid, Cabezoás, Castro and Vilouxe. Access and tips.',
-      intro:
-        '**Viewpoints by car** are the most comfortable way to see several balconies over the Sil canyon in little time, leaving from Parada de Sil.',
-      sections: [
+      "title": "Sil Canyon by car from Parada de Sil | Os Torgás and Cabezoás",
+      "h1": "Sil Canyon by car from Parada de Sil · Os Torgás and Cabezoás",
+      "description": "For two views of the Sil, start at Balcóns de Madrid and drive back to the village Measure from the village on the OU-0508 towards Luíntra.",
+      "intro": "For two views of the Sil, start at Balcóns de Madrid and drive back to the village. Take the OU-0508 towards Luíntra. Cabezoás is about 4 km from Parada de Sil, just beyond a bend.",
+      "sections": [
         {
-          id: 'route',
-          title: 'The route',
-          body: 'From Parada de Sil visit the Balcones de Madrid (200 m on foot from the car park), Cabezoás, Castro and Vilouxe. By car you combine several in a half day.',
+          "id": "os-torgas",
+          "title": "First stop at Os Torgás",
+          "body": "Leave the car in the designated parking area at Os Torgás. Follow the dirt path for about 200 m to the viewpoints. Allow about 400 m out and back, plus any walking along the railings."
         },
         {
-          id: 'tips',
-          title: 'Tips',
-          body: 'Confirm the concrete access of each viewpoint on the official tourism source, because the tracks and condition change. Carry water and leave no litter.',
+          "id": "cabezoas",
+          "title": "Driving to Cabezoás",
+          "body": "Watch for the roadside sign just beyond a bend. Slow down early and park before approaching the walkway."
         },
+        {
+          "id": "pasarela",
+          "title": "The view from the walkway",
+          "body": "At Cabezoás a wooden walkway leads to a platform facing the Coto das Boedas bend. The drop is particularly striking here. If heights bother you, assess the view from the start of the walkway first."
+        }
       ],
-      faq: [
+      "faq": [
         {
-          question: 'How many viewpoints in a day?',
-          answer:
-            'The four near Parada de Sil (Balcones, Cabezoás, Castro, Vilouxe) fit in a half day by car.',
+          "question": "Which stop comes first?",
+          "answer": "For two views of the Sil, start at Balcóns de Madrid and drive back to the village. Take the OU-0508 towards Luíntra. Cabezoás is about 4 km from Parada de Sil, just beyond a bend."
         },
         {
-          question: 'Do you pay for parking?',
-          answer:
-            'The Balcones de Madrid car park is an enabled area with no known barrier; we do not give a fare. Confirm on the official source.',
+          "question": "Which stop has a dirt path?",
+          "answer": "Leave the car in the designated parking area at Os Torgás. Follow the dirt path for about 200 m to the viewpoints. Allow about 400 m out and back, plus any walking along the railings."
         },
         {
-          question: 'Which is the best?',
-          answer:
-            'It depends on the panorama and the hour; compare them in the viewpoints guide (Balcones, Cabezoás, Castro, Vilouxe).',
+          "question": "Where do the 4 km start?",
+          "answer": "Measure from the village on the OU-0508 towards Luíntra. From the Os Torgás car park, add the drive back to Parada de Sil."
         },
+        {
+          "question": "How do I spot the turn for Cabezoás?",
+          "answer": "Watch for the roadside sign just beyond a bend. Slow down early and park before approaching the walkway."
+        },
+        {
+          "question": "What can I see from the platform?",
+          "answer": "At Cabezoás a wooden walkway leads to a platform facing the Coto das Boedas bend. The drop is particularly striking here. If heights bother you, assess the view from the start of the walkway first."
+        },
+        {
+          "question": "What if fog sets in on the road?",
+          "answer": "In poor visibility, postpone the second stop. Keep the bend clear even if you miss the entrance or want a photo."
+        }
       ],
-      related: ['miradores/comparativa', 'aparcamiento', 'parada-de-sil'],
-      updated: 'October 2026',
+      "related": [
+        "cerca/cabezoas",
+        "aparcamiento",
+        "miradores/comparativa",
+        "como-llegar"
+      ],
+      "updated": "December 2026"
     },
   },
 
