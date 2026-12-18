@@ -5,6 +5,14 @@ import { topicSlugs } from '@/lib/topics';
 const BASE_URL = 'https://balconsdemadrid.com';
 const LEGAL = ['privacy-policy', 'terms-of-service', 'cookie-settings'];
 
+// Content commit f83d50d updated these paths in every locale.
+const contentUpdates = new Map([
+  ['', '2026-12-18T01:13:55Z'],
+  ['/como-llegar', '2026-12-18T01:13:55Z'],
+  ['/aparcamiento', '2026-12-18T01:13:55Z'],
+  ['/rutas/miradores-en-coche', '2026-12-18T01:13:55Z'],
+]);
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
 
@@ -13,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const url = `${BASE_URL}/${locale}${path}`;
       entries.push({
         url,
-        lastModified: new Date('2026-10-23'),
+        lastModified: new Date(contentUpdates.get(path) ?? '2026-10-23'),
         changeFrequency: 'monthly',
         priority: path === '' ? 1 : 0.6,
         alternates: {
