@@ -333,7 +333,7 @@
   "sources": {
     "title": "Fuentes y enlaces útiles",
     "subtitle": "Fuentes oficiales y públicas utilizadas para esta guía independiente",
-    "intro": "Este sitio web es una guía de visita independiente y sin ánimo de lucro. No está afiliado al Concello de Parada de Sil ni a Turismo de la Ribeira Sacra. Los organismos públicos que aparecen abajo son las fuentes oficiales para novedades; las opiniones de los visitantes se publican en Google Maps.",
+    "intro": "Este sitio web es una guía de visita independiente. No está afiliado al Concello de Parada de Sil ni a Turismo de la Ribeira Sacra. Los organismos públicos que aparecen abajo son las fuentes oficiales para novedades; las opiniones de los visitantes se publican en Google Maps.",
     "sections": [
       {
         "id": "official",
@@ -447,7 +447,7 @@
       "paradaSil": "Ayuntamiento de Parada de Sil",
       "turismoGalicia": "Turismo Galicia"
     },
-    "disclaimer": "Este sitio web es una guía de visita independiente y sin ánimo de lucro. No está afiliado al Concello de Parada de Sil, a Turismo de la Ribeira Sacra ni a ningún organismo público.",
+    "disclaimer": "Este sitio web es una guía de visita independiente. No está afiliado al Concello de Parada de Sil, a Turismo de la Ribeira Sacra ni a ningún organismo público.",
     "imageCopyright": "Derechos de imagen: todas las imágenes pertenecen a sus respectivos fotógrafos y están protegidas por derechos de autor."
   },
   "privacy": {
@@ -482,7 +482,7 @@
       },
       {
         "title": "Derechos de imagen",
-        "content": "Todas las imágenes de este sitio pertenecen a sus respectivos fotógrafos y están protegidas por derechos de autor. El sitio se ofrece con fines educativos sin ánimo de lucro; si eres autor de alguna foto mostrada aquí y prefieres que la retiremos, contáctanos por los canales del pie de página y la retiraremos tras verificación."
+        "content": "Todas las imágenes de este sitio pertenecen a sus respectivos fotógrafos y están protegidas por derechos de autor. El sitio ofrece información independiente para visitantes; si eres autor de alguna foto mostrada aquí y prefieres que la retiremos, contáctanos por los canales del pie de página y la retiraremos tras verificación."
       },
       {
         "title": "Aviso legal",

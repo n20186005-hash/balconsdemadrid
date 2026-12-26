@@ -31,9 +31,9 @@ export interface TopicEntry {
 }
 
 export const INDEPENDENT_NOTE: Record<TopicLocale, string> = {
-  es: 'Guía turística independiente y sin ánimo de lucro. No está gestionada por el ayuntamiento ni por la oficina de turismo; las fuentes oficiales se citan a título informativo.',
-  gl: 'Guía turística independente e sen ánimo de lucro. Non está xestionada polo concello nin pola oficina de turismo; as fontes oficiais cítanse a título informativo.',
-  en: 'An independent, non-profit travel guide. It is not run by the town council or the tourism office; official sources are cited for information only.',
+  es: 'Guía turística independiente. No está gestionada por el ayuntamiento ni por la oficina de turismo; las fuentes oficiales se citan a título informativo.',
+  gl: 'Guía turística independente. Non está xestionada polo concello nin pola oficina de turismo; as fontes oficiais cítanse a título informativo.',
+  en: 'An independent travel guide. It is not run by the town council or the tourism office; official sources are cited for information only.',
 };
 
 /** All 42 planned slugs (future expansion). Only entries in TOPICS generate pages. */
